@@ -4896,18 +4896,6 @@ unbounce.com##.menu-mcp
 ! Footer - "Ask AI how Unbounce scales your marketing"
 unbounce.com##.footer-ai-nav
 
-! === University of Melbourne ===
-! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
-! Floating chatbot bubble
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au###stop1-fab
-||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au|~mytimetable.students.unimelb.edu.au
-! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"])
-! "OR" separator line is not needed when AI button is hidden
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"]) + div
-! Remove the text recommending the AI
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##+js(trusted-replace-node-text, #text, " We recommend the AI Assistant for quick help, but other options are available too.")
-
 ! === United Airlines ===
 ! -- https://www.united.com/en/us
 ! Search - Quick Answer
@@ -4932,6 +4920,18 @@ www.abdn.ac.uk##.gecko-chat-widget-app
 education.illinois.edu##.gecko-chat-widget-app
 ! * Reposition "back to top" button where AI chatbot would have been
 education.illinois.edu##ilw-back-to-top:style(--ilw-back-to-top--right: 40px !important)
+
+! === University of Melbourne ===
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
+! Floating chatbot bubble
+students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au###stop1-fab
+||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au|~mytimetable.students.unimelb.edu.au
+! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
+students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"])
+! "OR" separator line is not needed when AI button is hidden
+students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"]) + div
+! Remove the text recommending the AI
+students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##+js(trusted-replace-node-text, #text, " We recommend the AI Assistant for quick help, but other options are available too.")
 
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
