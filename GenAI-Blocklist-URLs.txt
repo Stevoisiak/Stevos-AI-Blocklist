@@ -69,6 +69,7 @@
 ||raphael.app^$document
 ||recraft.ai^$document
 ||simplified.com^$document
+||smartsolve.ai^$document
 ||starryai.com^$document
 ||sunnoai.com^$document
 ||suno.com^$document
