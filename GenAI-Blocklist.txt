@@ -1152,6 +1152,7 @@ www.dropbox.com##.oa-pulsar-effect-WAFFLE_DASH
 www.dropbox.com##.oa-pulsar-effect-WAFFLE_RECLAIM
 
 ! === DuckDuckGo ===
+! -- https://duckduckgo.com/settings#aifeatures
 ! Set "Duck.ai" to "Off"
 duckduckgo.com##+js(set-cookie, bg, -1)
 !#if adguard
@@ -1162,6 +1163,8 @@ duckduckgo.com#%#//scriptlet('trusted-set-cookie', 'bg', '-1')
 duckduckgo.com##+js(set-cookie, be, 0)
 ! Set "Hide AI-Generated Images" to "On"
 duckduckgo.com##+js(set-cookie, bj, 1)
+! Set "Explore More" to "Never"
+duckduckgo.com##+js(set-cookie, bl, 0)
 
 ! -- https://duckduckgo.com/ (Homepage)
 ! * Backup if disabling Duck.ai with `set-cookie` failed
