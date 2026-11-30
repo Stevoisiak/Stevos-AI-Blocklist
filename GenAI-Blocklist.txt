@@ -1466,6 +1466,11 @@ www.forbes.com##.jwGQ_
 ! Article summary
 www.forbes.com##.genAiSummary
 
+! -- https://www.forbes.com/search/?q=test
+! Search AI overview
+www.forbes.com##+js(set-local-storage-item, aiToggleSwitch, off)
+www.forbes.com##section[class^="Shared_aiOverviewSection__"]
+
 ! === FreeConvert ===
 ! -- https://www.freeconvert.com/image-converter
 ! AI photo editor
