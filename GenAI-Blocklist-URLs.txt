@@ -63,6 +63,7 @@
 ||picsart.com^$document
 ||pixlr.com^$document
 ||poe.com^$document
+||policychat.thehub.ca^$document
 ||pollo.ai^$document
 ||qwen.ai^$document
 ||raphael.app^$document

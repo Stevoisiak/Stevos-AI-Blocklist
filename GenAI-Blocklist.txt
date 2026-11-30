@@ -4704,6 +4704,11 @@ testsigma.com##footer div.space-y-4:has([href^="//chat.openai.com/?q="])
 www.theatlantic.com##[data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]
 www.theatlantic.com##[class^="GamesHubLayout_featuredList__"]:has(> [data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]:only-child)
 
+! === The Hub ===
+! -- https://thehub.ca/2026/11/23/canada-could-have-enjoyed-a-67-billion-surplus-instead-of-its-62-billion-deficit-heres-how/
+! Policy Chat - Ask about this article
+thehub.ca##.policychat-tile
+
 ! === The Information ===
 ! -- https://www.theinformation.com
 ! Header button for deep research
