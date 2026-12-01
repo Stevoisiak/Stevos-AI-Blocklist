@@ -75,6 +75,7 @@
 ||sunnoai.com^$document
 ||suno.com^$document
 ||synthesia.io^$document
+||type.ai^$document
 ||urbandictionary.ai^$document
 ||visualgpt.io^$document
 
