@@ -525,6 +525,10 @@ www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][d
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
 
+! -- https://www.google.com/search/howsearchworks/
+! Featured Topics - Generative AI in Search
+www.google.com##.glue-card__horizontal-small[href="https://blog.google/products/search/generative-ai-google-search-may-2024/"]
+
 ! === Google Search (about) ===
 ! -- https://www.search.google/ways-to-search/lens/
 ! Header items
