@@ -6473,6 +6473,11 @@ vxxx.com##.ai
 ! Videos tagged AI
 wanktank.co#?#.thumb:has(> a:not([title*="kizuna ai" i]):matches-attr(title="/\bai\b/i"))
 
+! === Watch Hentai (NSFW) ===
+! -- https://watchhentai.net/3d/
+! Images with AI tag
+watchhentai.net##.item:has(.buttonextra--ai)
+
 ! === WatchPorn (NSFW) ===
 ! Header
 watchporn.to##.header__top-txt:has(> [href="https://www.ourdreamersai.com/78G5886/3QQG7/?uid=11&source_id=wptop"])
@@ -6492,7 +6497,6 @@ xanimu.com##[title="Create AI Slut"]
 xanimu.com##[title="Undress AI"]
 xanimu.com##[title="AI JERK OFF"]
 
-!=====================
 ! === xGroovy (NSFW) ===
 ! -- https://xgroovy.com/best/
 ! AI Tag
