@@ -4943,6 +4943,12 @@ education.illinois.edu##.gecko-chat-widget-app
 ! * Reposition "back to top" button where AI chatbot would have been
 education.illinois.edu##ilw-back-to-top:style(--ilw-back-to-top--right: 40px !important)
 
+! === University of Melbourne ===
+! -- https://students.unimelb.edu.au/
+! Floating chatbot bubble
+! * Don't hide if user has an active conversation or user is on AI assistant page
+students.unimelb.edu.au##body:not(:has(iframe#embeddedMessagingFrame, .page-local-history [href="https://students.unimelb.edu.au/support-and-wellbeing/stop-1/ai-assistant"])) #stop1-fab
+
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
 ! Bottom right - "Ask UPS" chat button & chat window
