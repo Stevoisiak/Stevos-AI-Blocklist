@@ -3167,6 +3167,14 @@ www.macys.com##.generated-summary-main-container
 ! "Ask Macy’s" search suggestions
 www.macys.com##.ai-overview-wrapper
 
+! === Magnific ===
+! -- https://www.magnific.com/free-photos-vectors/black-t-shirt-mockup
+! Header - Create an AI image/video
+www.magnific.com###related-tag-item-Create\ an\ AI\ image
+www.magnific.com###related-tag-item-Create\ an\ AI\ video
+! Navbar - Use Mangnific - MCP
+www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
+
 ! === Mailchimp ===
 ! -- https://mailchimp.com/
 ! Ask Mailchimp Assistant
