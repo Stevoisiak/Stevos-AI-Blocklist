@@ -3151,9 +3151,11 @@ macmdviewer.com##.ai-share
 macmdviewer.com##.footer-col li:has(> [href="/docs/integrations"])
 
 ! === Macys ===
+! -- https://www.macys.com/
+! Header - Ask Macy's in header (desktop & mobile)
+www.macys.com##div:has(> #ask-ai-gecx-button)
+
 ! -- https://www.macys.com/shop/product/easy-spirit-womens-acasia-slip-on-flats?ID=16015298
-! Ask Macy's in header
-www.macys.com##.convo-commerce-wrapper:has(> #ask-ai-gecx-button)
 ! AI question bubbles
 www.macys.com##.divider-icon:has(+.google-prompts)
 www.macys.com##.google-prompts
