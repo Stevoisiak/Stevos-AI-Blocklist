@@ -2316,6 +2316,7 @@ one.google.com##.aTVMOe.RLyrIe.KGSMie
 www.google.*##.HoXidc
 ! * Search page
 www.google.*##.ECfIkf
+www.google.*##.FyY3Xc.vxrFsc
 
 ! Remove AI hyperlinks from Google Doodle Logos
 !#if ext_ublock
