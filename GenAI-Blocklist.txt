@@ -4330,7 +4330,6 @@ www.sciencedirect.com###reading-assistant-main-body-section
 www.flyscoot.com##.ai-trip-section
 www.flyscoot.com##.vertical-divider:has(+ .currency-section)
 
-!=============
 ! === Scribd ===
 ! -- https://www.scribd.com/doc/235674068/List-of-School-With-Contact-Details?language_settings_changed=English
 ! Left sidebar - Ask AI button
@@ -4636,6 +4635,10 @@ www.supersummary.com##.e1jtsgu01:has(> [src="/ai-assistant-icon.svg"])
 ! === Suse ===
 ! Chatbot in sidebar
 ||js.qualified.com$script,domain=www.suse.com
+
+! === SVG Viewer ===
+! "Edit with AI" button
+svgviewer.dev##.inset-ring-orange-400\/40:has([aria-label="Edit with AI"])
 
 ! === Talent Yard ===
 ! Floating assistant icon
