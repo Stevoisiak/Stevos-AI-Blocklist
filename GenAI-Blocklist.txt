@@ -4256,8 +4256,6 @@ www.rediff.com##.navlink:has(> [data-secid="nav_aisitebuilder"])
 regex101.com##button[data-section="assistant"][aria-pressed="false"]
 ! Explanation - AI Assistant paragraph
 regex101.com##section[data-section="explanation"] p:has(button[aria-label="Open AI Assistant"])
-! Update notice for v14.5.0 with AI Assistant
-regex101.com##[aria-label="Notifications"] > [role="dialog"]:has([href="https://docs.regex101.com/application/ai-assistant/"])
 
 ! -- https://regex101.com/?regex=test&testString=&flags=gm&flavor=pcre2&delimiter=%2F
 ! Match Information - Ask AI
