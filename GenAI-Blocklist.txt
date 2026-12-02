@@ -4922,16 +4922,24 @@ education.illinois.edu##.gecko-chat-widget-app
 education.illinois.edu##ilw-back-to-top:style(--ilw-back-to-top--right: 40px !important)
 
 ! === University of Melbourne ===
+! -- https://students.unimelb.edu.au/
+! Floating "Stop 1" AI assistant chatbot bubble
+students.unimelb.edu.au###stop1-fab
+! Script for "Stop 1" AI assistant
+||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au
+
 ! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
-! Floating chatbot bubble
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au###stop1-fab
-||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au|~mytimetable.students.unimelb.edu.au
 ! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"])
-! "OR" separator line is not needed when AI button is hidden
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##.content-block__inner > div:has([onclick="launchChat()"]) + div
-! Remove the text recommending the AI
-students.unimelb.edu.au,~mytimetable.students.unimelb.edu.au##+js(trusted-replace-node-text, #text, " We recommend the AI Assistant for quick help, but other options are available too.")
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"])
+! * "OR" separator line
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"]) + div:has(> hr)
+! * Text recommending AI
+!   Using optional regex group to match wording on other pages 
+students.unimelb.edu.au##.content-block__inner > p:has-text(/We recommend the (Stop 1 )?AI Assistant for quick help/)
+
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/enrolment
+! "Ask Stop 1 AI Assistant" button under "Need more help?"
+students.unimelb.edu.au##.button[onclick="launchChat()"]
 
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
