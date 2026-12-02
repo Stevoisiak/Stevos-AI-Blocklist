@@ -63,15 +63,19 @@
 ||picsart.com^$document
 ||pixlr.com^$document
 ||poe.com^$document
+||policychat.thehub.ca^$document
 ||pollo.ai^$document
 ||qwen.ai^$document
 ||raphael.app^$document
 ||recraft.ai^$document
 ||simplified.com^$document
+||smartsolve.ai^$document
+||spoe.ai^$document
 ||starryai.com^$document
 ||sunnoai.com^$document
 ||suno.com^$document
 ||synthesia.io^$document
+||type.ai^$document
 ||urbandictionary.ai^$document
 ||visualgpt.io^$document
 

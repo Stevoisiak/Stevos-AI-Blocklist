@@ -525,6 +525,10 @@ www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][d
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
 
+! -- https://www.google.com/search/howsearchworks/
+! Featured Topics - Generative AI in Search
+www.google.com##.glue-card__horizontal-small[href="https://blog.google/products/search/generative-ai-google-search-may-2024/"]
+
 ! === Google Search (about) ===
 ! -- https://www.search.google/ways-to-search/lens/
 ! Header items
@@ -812,12 +816,6 @@ render.com##.relative.inline-flex.items-stretch.mb-20:has([d="M4,18H2V4A2,2,0,0,
 ! -- https://developer.salesforce.com/docs/platform/lightning-component-reference/guide
 ! Copy as markdown
 developer.salesforce.com##doc-content-action-toolbar
-
-! === Sankaku Complex (NSFW) ===
-! -- https://chan.sankakucomplex.com/ (logged in)
-! Images tagged as AI made
-! * Filter bugs out for some users when infinite scrolling is enabled. Need to investigate. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/317
-chan.sankakucomplex.com##.post-preview:has([data-auto_page~="ai-assisted"], [data-auto_page~="ai-created"], [data-auto_page~="ai-upscaled"], [data-auto_page~="ai-voiced"])
 
 ! === ScienceDirect ===
 ! -- https://www.sciencedirect.com/

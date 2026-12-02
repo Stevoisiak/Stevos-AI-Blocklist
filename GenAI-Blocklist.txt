@@ -1126,6 +1126,15 @@ hub.docker.com##.MuiAccordion-root:has([id="Generative AI-content"])
 ! Machine Learning & AI section category
 hub.docker.com#?#.MuiTypography-h4:has-text(Machine Learning & AI):upward(.MuiStack-root.css-1hqz9cp)
 
+! === Docusign ===
+! -- https://apps.docusign.com/sign/app?t_dss=%7B%7D&site=au.docusign.net&ti=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+! * A document security code is needed to access the page
+! "Summarise this agreement" floating box that pops up once/day
+apps.docusign.com##[data-qa="tools-callout-panel"]:has([data-widget-id="@shared/ai-assisted-callout"])
+! Summarise button in sidebar
+apps.docusign.com###toolbar-ai-button-label
+apps.docusign.com##button[data-qa="toolbar-ai-button"]
+
 ! === Drinkmate ===
 ! -- https://idrinkproducts.com/
 ! Floating chatbot icon in bottom right
@@ -1152,6 +1161,7 @@ www.dropbox.com##.oa-pulsar-effect-WAFFLE_DASH
 www.dropbox.com##.oa-pulsar-effect-WAFFLE_RECLAIM
 
 ! === DuckDuckGo ===
+! -- https://duckduckgo.com/settings#aifeatures
 ! Set "Duck.ai" to "Off"
 duckduckgo.com##+js(set-cookie, bg, -1)
 !#if adguard
@@ -1162,6 +1172,8 @@ duckduckgo.com#%#//scriptlet('trusted-set-cookie', 'bg', '-1')
 duckduckgo.com##+js(set-cookie, be, 0)
 ! Set "Hide AI-Generated Images" to "On"
 duckduckgo.com##+js(set-cookie, bj, 1)
+! Set "Explore More" to "Never"
+duckduckgo.com##+js(set-cookie, bl, 0)
 
 ! -- https://duckduckgo.com/ (Homepage)
 ! * Backup if disabling Duck.ai with `set-cookie` failed
@@ -1465,6 +1477,11 @@ fontawesome.com##.ais-StateResults .column-6:has(> [href="/ai"])
 www.forbes.com##.jwGQ_
 ! Article summary
 www.forbes.com##.genAiSummary
+
+! -- https://www.forbes.com/search/?q=test
+! Search AI overview
+www.forbes.com##+js(set-local-storage-item, aiToggleSwitch, off)
+www.forbes.com##section[class^="Shared_aiOverviewSection__"]
 
 ! === FreeConvert ===
 ! -- https://www.freeconvert.com/image-converter
@@ -3463,6 +3480,14 @@ teams.cloud.microsoft,teams.microsoft.com##[data-tid="store-provider-app:co:copi
 ! "Categories" in Apps sidebar ("Agents we love", "Boost productivity with agents")
 teams.cloud.microsoft,teams.microsoft.com##[data-tid="store-collection-app:co:featuredapps"], [data-tid="store-collection-app:co:abc1"]
 
+! === Million Short ===
+! Switcher for AI Agent mode
+millionshort.com##.ag-switch:has(> [data-side="agents"]:not([aria-current="page"]))
+! Web Search API for AI Agents
+millionshort.com##.home-links > [href="/agents"]
+! Footer - AI Agents
+millionshort.com##footer > [href="/agents"]
+
 ! === MinIO ===
 ! -- https://docs.min.io/aistor/
 ! AI on search results page 
@@ -4305,7 +4330,6 @@ www.sciencedirect.com###reading-assistant-main-body-section
 www.flyscoot.com##.ai-trip-section
 www.flyscoot.com##.vertical-divider:has(+ .currency-section)
 
-!=============
 ! === Scribd ===
 ! -- https://www.scribd.com/doc/235674068/List-of-School-With-Contact-Details?language_settings_changed=English
 ! Left sidebar - Ask AI button
@@ -4612,6 +4636,10 @@ www.supersummary.com##.e1jtsgu01:has(> [src="/ai-assistant-icon.svg"])
 ! Chatbot in sidebar
 ||js.qualified.com$script,domain=www.suse.com
 
+! === SVG Viewer ===
+! "Edit with AI" button
+svgviewer.dev##.inset-ring-orange-400\/40:has([aria-label="Edit with AI"])
+
 ! === Talent Yard ===
 ! Floating assistant icon
 talent.performyard.com##+js(json-prune-fetch-response, *, , propsToMatch, /v1/ai/)
@@ -4698,6 +4726,11 @@ testsigma.com##footer div.space-y-4:has([href^="//chat.openai.com/?q="])
 ! Lemony Snicket LLM game
 www.theatlantic.com##[data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]
 www.theatlantic.com##[class^="GamesHubLayout_featuredList__"]:has(> [data-event-puzzle-name="lemony-snicket-suspicious-incident-dubious-park"]:only-child)
+
+! === The Hub ===
+! -- https://thehub.ca/2026/11/23/canada-could-have-enjoyed-a-67-billion-surplus-instead-of-its-62-billion-deficit-heres-how/
+! Policy Chat - Ask about this article
+thehub.ca##.policychat-tile
 
 ! === The Information ===
 ! -- https://www.theinformation.com
@@ -5627,6 +5660,8 @@ studio.youtube.com###comment-smart-replies
 ! "Brainstorm video ideas" in action menu (⋮)
 studio.youtube.com##[test-id="VIDEO_BRAINSTORM_IDEA"]
 ! "Get Suggestions" button for thumbnail
+studio.youtube.com##.ytcpVideoThumbnailEditorAskStudioContainer
+! * Possibly no longer used
 studio.youtube.com##.ask-studio-container
 ! Editor - Create - Turn audio into Short
 studio.youtube.com###entrypoint-audiovision-shorts-row
@@ -6455,6 +6490,11 @@ vxxx.com##.ai
 ! Videos tagged AI
 wanktank.co#?#.thumb:has(> a:not([title*="kizuna ai" i]):matches-attr(title="/\bai\b/i"))
 
+! === Watch Hentai (NSFW) ===
+! -- https://watchhentai.net/3d/
+! Images with AI tag
+watchhentai.net##.item:has(.buttonextra--ai)
+
 ! === WatchPorn (NSFW) ===
 ! Header
 watchporn.to##.header__top-txt:has(> [href="https://www.ourdreamersai.com/78G5886/3QQG7/?uid=11&source_id=wptop"])
@@ -6474,7 +6514,6 @@ xanimu.com##[title="Create AI Slut"]
 xanimu.com##[title="Undress AI"]
 xanimu.com##[title="AI JERK OFF"]
 
-!=====================
 ! === xGroovy (NSFW) ===
 ! -- https://xgroovy.com/best/
 ! AI Tag

@@ -5,14 +5,12 @@ This repository categorizes filters between two files: a main list `GenAI-Blockl
 ### Items to hide in the main filters
 * AI generated summaries of search results, user reviews, articles, or videos.
 * Buttons and banners promoting generative AI features on sites/pages where generative AI features are not the primary focus
-* Chatbots powered by generative AI that have no option to contact a human for support.
 * Videos, images, and stories labeled as AI generated on content hosting sites like DeviantArt, Pixiv, or AO3.
 * Social media posts labeled as AI generated.
 * Automatically generated video dubs.
 * Avoid filtering items that impact core site functionality or have non-AI related functionality.
 
 ### Items to hide in the extra filters
-* AI chatbots that have an option to contact human support agents.
 * Filters that have a chance of blocking non-ai generated content
 * Filters that have a chance of breaking site functionality
 
