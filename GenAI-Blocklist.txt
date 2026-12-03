@@ -2018,6 +2018,10 @@ analytics.google.com##gmp-chat-entry-point
 analytics.google.com##gmp-suggestion-dropdown > div:has(#ask-chatbotundefined)
 ! Insights button in report header
 analytics.google.com##ga-toolbar-icon-button-component.ga-intelligence-button
+! Ask Advisor magnifying glass icon when hovering over card/panel
+analytics.google.com##.chip:has(> ga-interactive-analysis-button)
+! * used if hover-chip also has thumbs feedback buttons
+analytics.google.com##.feedback-chip-wrapper-prefix:has(> ga-interactive-analysis-button)
 
 ! === Google Arts and Culture ===
 ! -- https://artsandculture.google.com/asset/sights-in-and-around-kyoto-unknown/8QHASebeKxBYFA
