@@ -4965,9 +4965,23 @@ education.illinois.edu##ilw-back-to-top:style(--ilw-back-to-top--right: 40px !im
 
 ! === University of Melbourne ===
 ! -- https://students.unimelb.edu.au/
-! Floating chatbot bubble
-! * Don't hide if user has an active conversation or user is on AI assistant page
-students.unimelb.edu.au##body:not(:has(iframe#embeddedMessagingFrame, .page-local-history [href="https://students.unimelb.edu.au/support-and-wellbeing/stop-1/ai-assistant"])) #stop1-fab
+! Floating "Stop 1" AI assistant chatbot bubble
+students.unimelb.edu.au###stop1-fab
+! Script for "Stop 1" AI assistant
+||unimelb.my.site.com/ESWAIAgent$script,domain=students.unimelb.edu.au
+
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/timetable
+! "Ask Stop 1 AI Assistant" button under "Need help with your timetable?"
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"])
+! * "OR" separator line
+students.unimelb.edu.au##.content-block__inner > div:has(> [onclick="launchChat()"]) + div:has(> hr)
+! * Text recommending AI
+!   Using optional regex group to match wording on other pages 
+students.unimelb.edu.au##.content-block__inner > p:has-text(/We recommend the (Stop 1 )?AI Assistant for quick help/)
+
+! -- https://students.unimelb.edu.au/support-and-wellbeing/stop-1/categories/enrolment
+! "Ask Stop 1 AI Assistant" button under "Need more help?"
+students.unimelb.edu.au##.button[onclick="launchChat()"]
 
 ! === UPS ===
 ! -- https://www.ups.com/track (Track a package)
