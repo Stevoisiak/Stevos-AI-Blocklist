@@ -4578,6 +4578,13 @@ www.startpage.com##.products-section > [href^="https://vanish.startpage.com/"]
 ! Floating chat button > AI Answers
 static.app##.c-FluffyCard[href="/ai-answers"]
 
+! === Statistica ===
+! -- https://www.statista.com/statistics/1020957/cgi-animated-movie-production-costs-us/
+! Ask AI button
+www.statista.com##[data-gtm="statistics__ask-rai-button"]
+! Copy for AI button
+www.statista.com##[data-gtm="udv-widget__data-copy-for-ai--clicked-current_view"]
+
 ! === Strato Webmail ===
 ! -- https://webmail.strato.de/appsuite/
 ! "AI-Chat" button in right sidebar
