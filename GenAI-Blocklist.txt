@@ -2424,6 +2424,18 @@ www.google.*##.oGdvd
 ! Transient "AI Mode experience" promo dialog for Google app (mobile)
 www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
 
+! Sidebar (closed) - New thread button
+! * 2 filters for before & after page load
+www.google.*##button[data-lhsb="new"]
+www.google.*##.aim-lhs-panel-container [jsname="gGP3ve"]
+! Sidebar - New thread/Search threads
+www.google.*##.aim-lhs-panel-container .Vt1EGb
+! Sidebar - Notebooks/Recent (AI mode history) sections
+www.google.*###aim-lhs-panel-threads-view-container
+! Sidebar - Settings (AI mode public links/Media watermarking)
+www.google.*##[data-value="manage_public_links"]
+www.google.*##[data-value="gen_ai_media_watermarking"]
+
 ! -- https://www.google.com/search?q=caine
 ! AI Overview header logo
 ! Non-AI pieces like images can stay, but use :has() to make sure the actual AI element is something we caught in other filters
