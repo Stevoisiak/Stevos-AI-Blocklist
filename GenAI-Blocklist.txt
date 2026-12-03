@@ -5644,6 +5644,8 @@ studio.youtube.com##ytcp-creator-chat-trigger
 ! * There's an "Chat with creator support" button that uses AI, but you can get a real person
 !   by asking to "Talk with a human", so the rule is commented out below.
 ! studio.youtube.com##.ytcpSamChatHost
+! Sidebar - Ask Studio
+studio.youtube.com###main-menu > .ytcp-navigation-drawer:has([href$="/ask_studio"]:not([aria-current="page"]))
 
 ! -- https://studio.youtube.com/channel/[channel_id]/ (Dashboard tab)
 ! "Catch me up on this video"
