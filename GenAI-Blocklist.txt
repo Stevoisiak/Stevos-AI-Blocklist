@@ -1278,6 +1278,14 @@ emojicombos.com###introEl > [href="https://perchance.org/ai-chat"]
 ! Tip for AI icon generator
 emojicombos.com##.step-body > div:has(> [href="https://perchance.org/ai-icon-generator"])
 
+! === Employee Navigator ===
+! -- https://www.employeenavigator.com/benefits/404
+! AI Assistant button in bottom right
+! * Make non-ai hover options visible instead
+www.employeenavigator.com##.help-widget-link-container {opacity: 1 !important; z-index: 2 !important; max-width: 100% !important; position: relative !important}
+www.employeenavigator.com##.help-widget-hover-link {display: none !important}
+www.employeenavigator.com##.help-widget-link.icon-af-comment {display: none !important}
+
 ! === eVero ===
 ! -- https://devhome.evero.net/deployments
 ! Executive AI Summary tab
