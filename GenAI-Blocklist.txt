@@ -3857,6 +3857,10 @@ www.oed.com###AIOverlay
 ! AI Chatbot
 www.paychex.com###q-messenger-frame
 
+! -- https://login.flex.paychex.com/login_static/UsernameOnly.html
+! Floating WISE AI assistant button
+paychex.com###chatFabContainer
+
 ! -- https://myapps.paychex.com/ (Logged in, Paychex Flex)
 ! "Chat now" button in left sidebar
 myapps.paychex.com##png-chat-launcher
