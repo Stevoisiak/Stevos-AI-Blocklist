@@ -54,8 +54,8 @@ Most filter rules in this list use CSS selectors to select AI elements to hide. 
 
 For more information on creating cosmetic CSS rules, refer to the following guides:
 
+* [AdGuard - How to create your own ad filters](https://adguard.com/kb/general/ad-filtering/create-own-filters/)
 * [Mozilla - Basic CSS selectors](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors)
-* [AdGuard - How to create your own ad filters (cosmetic rule)](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule)
 
 For more advanced filtering, the following resources may also help.
 
