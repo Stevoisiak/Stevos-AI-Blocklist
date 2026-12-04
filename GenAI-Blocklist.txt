@@ -155,6 +155,10 @@ www.amazon.*###shopTalk_feature_div
 ! "Looking for specific info?" section above reviews
 www.amazon.*###nile-inline-btf_feature_div
 ! "Customers say" section
+www.amazon.*##[data-testid="overall-summary"]
+www.amazon.*##[data-testid="ai-disclaimer"]
+www.amazon.*##[data-testid="dp-reviews-btf-ai-pills-placement"]
+! * No longer used?
 www.amazon.*##[data-csa-c-painter="review-highlights-experience"]
 www.amazon.*##.cr-reviews-ai-pills-t2
 ! - Mobile
