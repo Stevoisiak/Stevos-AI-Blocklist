@@ -46,6 +46,8 @@ The prefixes are:
 
 Additionally, if the altered change only applies to the extra filters, it should begin with a +.
 
+In the pull request, please provide screenshots of what the page looks like before and after the filters are applied.
+
 ## Resources for learning to create filters
 
 Most filter rules in this list use CSS selectors to select AI elements to hide. This type of rule is known as a cosmetic rule or an element hiding filter. To borrow an image from [AdGuard's filter guide](https://adguard.com/kb/general/ad-filtering/create-own-filters/#cosmetic-rule):
