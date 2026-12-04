@@ -259,6 +259,10 @@ www.enikos.gr##[aria-labelledby="article-synopsis-heading"]
 ! Homepage AI promo section
 www.evero.com##.giving:has([src="https://www.evero.com/wp-content/uploads/2025/10/AI-ASSIST.png"])
 
+! -- https://everoed.evero.com/ (logged in)
+! AI generated holiday banner image
+||everoed.evero.com/assets/images/dec-ed-855fd873474a8b34e8332c0bce28e121.png$image,domain=everoed.evero.com
+
 ! === Facebook ===
 ! -- https://www.facebook.com/story.php?story_fbid=1158034545997275&id=528533942280675 (mobile)
 ! Meta AI - What others are saying
