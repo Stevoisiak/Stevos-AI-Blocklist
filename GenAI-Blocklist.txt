@@ -7,10 +7,6 @@
 ! Primary goal:
 ! * Hide website features that use Generative AI.
 !
-! Secondary goals:
-! * Hide website-specific content promoting AI features.
-! * Hide website-specific content that was AI-generated.
-!
 ! Not covered:
 ! * Human-written news articles about Generative AI.
 ! * Options menus for configuring Generative AI features.
