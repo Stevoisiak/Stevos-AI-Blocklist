@@ -6128,6 +6128,10 @@ hentairun.com,imhentai.xxx##[data-tags~="17861"]
 ! === Hentaivox (NSFW) ===
 hentaivox.com##.affil-in-content:has([data-value*="AI Porn Video"])
 
+! === Hentay (NSFW) ===
+! Footer - AI Girlfriend Maker
+hentay.co##.menu-item:has(> [href="https://www.luvy.ai"])
+
 ! === ihentai (NSFW) ===
 ! Header - AI Hentai
 ihentai.com##.nav-ai
