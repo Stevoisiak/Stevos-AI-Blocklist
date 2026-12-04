@@ -4534,6 +4534,11 @@ www.sogou.com##.reactResult
 ! Google Cloud header promo
 sourceforge.net###google-cloud
 
+! === Southern Illinois University Edwardsville ===
+! -- https://www.siue.edu/human-resources/faqs/pages/what-is-the-difference-between-a-foreign-national-and-a-nonresident-alien.shtml
+! Floating AI chat
+||platform.collegevine.com/trellis/webchat/$script,domain=www.siue.edu
+
 ! === Spaceship Domains ===
 ! -- https://www.spaceship.com/
 ! Header - 'Ask Alf' AI Assistant Button
