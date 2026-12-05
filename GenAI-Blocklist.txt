@@ -826,6 +826,11 @@ codecademy.com##.gamut-1efsrtw-Box:has(> [href="/catalog/subject/artificial-inte
 ! Learn with AI builder
 codecademy.com##.ex43pi30:has(> [href="/ai-builder"])
 
+! === CoinDesk ===
+! -- https://www.coindesk.com/price/bitcoin
+! AI Insights button
+www.coindesk.com##.gap-2 > button.h-7:has([d^="M8.344 9.20025C8.87674 9.20025"])
+
 ! === CoinMarketCap ===
 ! -- https://coinmarketcap.com/
 ! Floating AI chat
