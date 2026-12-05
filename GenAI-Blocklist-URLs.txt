@@ -124,6 +124,7 @@
 ||charmiai.com^$document
 ||chat.romanticai.com^$document
 ||cherrypop.ai^$document
+||clothoff.net^$document
 ||clothoff.xxx^$document
 ||craveu.ai^$document
 ||creamporn.ai^$document
@@ -145,6 +146,7 @@
 ||flirti.ai^$document
 ||fotoxai.com^$document
 ||freakybestie.app^$document
+||freenudifier.com^$document
 ||fuckd.ai^$document
 ||funfun.ai^$document
 ||fyf.com^$document

@@ -5902,6 +5902,10 @@ hentai.name,nhentai.net#?##content > .container .gallery:has-text(/(ai generated
 gelbooru.com##div[style="padding\: 20px; font-size\: 1.2em; font-weight\: bold;"]:has(> [target="_blank"])
 nhentai.net##.desktop > [href="//tsyndicate.com/api/v1/direct/e220320bd2e542b8a2ab7cd2c5a9df8c?"]
 
+! === Camsoda (NSFW) ===
+! Navbar - AI Girls
+www.camsoda.com##[href="https://camsoda.ai/"]
+
 ! === CartoonPorn (NSFW) ===
 ! AI GF in navbar
 www.cartoonporn.com##.item:has(> [href="https://z0000g.yvmads.com/api/direct/298767"])
@@ -5963,8 +5967,14 @@ www.fapnado.xxx###list_videos_related_videos_items > .item:not(.relateditem):has
 www.fetishpapa.com##.navmenu > li:has(> [title^="AI JERK OFF"])
 
 ! === Free Hentai Stream (NSFW) ===
-! Navbar
+! Navbar - AI Porn
 watch.freehentaistream.com##[title="Watch AI Porn Videos!"]
+! Top Friends - AI Hentai
+watch.freehentaistream.com##li:has(> [href="https://nsfw.tools/collections/ai-hentai"])
+! AI Hentai ad in video section
+||watch.freehentaistream.com/aigirlfr/ai$subdocument,domain=watch.freehentaistream.com
+watch.freehentaistream.com###videoBoxIDspsg:has([href="https://watch.freehentaistream.com/getaigirl/ai"])
+
 
 ! === Freeuse Porn (NSFW) ===
 ! "AI Cum Sluts" category
@@ -6310,6 +6320,30 @@ theporndude.com##.category-list-item:is([class*=" ai-"], [class*="-ai-"])
 ! Category cards
 theporndude.com##.category-top-card:is([class*=" ai-"], [class*="-ai-"])
 
+! === Porn Mate (NSFW) ===
+! Header links
+pornmate.com###headerMainMenu > li:has(> [href="https://pornmate.com/ai-porn/"])
+pornmate.com##.header_sponsored > li:has(> [href="https://link.pornmate.com/sites/darlink/"])
+pornmate.com##.header_sponsored > li:has(> [href="https://link.pornmate.com/sites/secrets/"])
+pornmate.com##.header_sponsored > li:has(> [href="https://link.pornmate.com/sites/nudify/"])
+pornmate.com##.header_sponsored > li:has(> [href="https://link.pornmate.com/sites/playbox/"])
+! Lists of AI porn sites
+pornmate.com##.grid-item:has(.title [href="https://pornmate.com/ai-porn-generator-sites"])
+pornmate.com##.grid-item:has(.title [href="https://pornmate.com/ai-porn-sites"])
+pornmate.com##.grid-item:has(.title [href="https://pornmate.com/deepfake-porn-sites"])
+
+! -- https://pornmate.com/video
+! Flashing AI Porn promo
+pornmate.com##div:has(> [href="https://pornmate.com/ai-porn-generator-sites"])
+
+! === Porn Sites XXX (NSFW) ===
+! Sidebar - Most Wanted - AI Generators
+pornsites.xxx##li:has(> [href="https://pornsites.xxx/ai-porn-sites"])
+! List of AI Porn sites
+pornsites.xxx##.catlist:has(> [data-name="AI Porn Generator Sites"])
+! Latest porn site updates - Sites with AI Generators category
+pornsites.xxx##li:has(> .card_item > .tag-category[href="/ai-porn-sites"])
+
 ! === Reddit Tube (NSFW) ===
 ! Navbar
 www.reddvideo.tube##.nav-item:has(> [href="https://www.gptgirlfriend.online/"])
@@ -6484,6 +6518,10 @@ toppornsites.com##.best-ai-porn-sites
 toppornsites.com##.best-ai-porn-generators
 ! Site with AI badge
 toppornsites.com##.individualLiMagnigying:has(> .has-ai-badge)
+
+! === Tube Porn List (NSFW) ===
+! List for AI sites category
+tubepornlist.com##.card-home-list:has(.site-category-title[href="https://tubepornlist.com/sites/category/ai-porn-sites"])
 
 ! === Tube8 (NSFW) ===
 ! -- https://www.tube8.com/
