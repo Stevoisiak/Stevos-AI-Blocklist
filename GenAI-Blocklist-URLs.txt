@@ -16,6 +16,7 @@
 ||ask.brave.com^$document
 ||assistant.kagi.com^$document
 ||bylo.ai^$document
+||chat.deepseek.com^$document
 ||chat.z.ai^$document
 ||chatgpt.com^$document
 ||claude.ai^$document
@@ -52,6 +53,7 @@
 ||labs.google^$document
 ||leonardo.ai^$document
 ||liveavatarai.com^$document
+||logoai.ai^$document
 ||lumo.proton.me^$document
 ||magicstudio.com^$document
 ||meta.ai^$document
