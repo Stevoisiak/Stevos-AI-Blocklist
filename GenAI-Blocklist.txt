@@ -5587,6 +5587,8 @@ m.youtube.com##ytm-expandable-metadata-renderer:has(.expandableMetadataRendererC
 ! "Ask" button below video
 www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 www.youtube.com##.you-chat-entrypoint-button
+! * Overflow ... menu if window size is too small
+www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
 ! * Currently broken on mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
 ! m.youtube.com##.you-chat-entrypoint-button
 ! Floating "Ask about this video" button over video
