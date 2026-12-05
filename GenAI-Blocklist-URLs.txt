@@ -70,6 +70,7 @@
 ||recraft.ai^$document
 ||simplified.com^$document
 ||smartsolve.ai^$document
+||soul.app^$document
 ||spoe.ai^$document
 ||starryai.com^$document
 ||sunnoai.com^$document
