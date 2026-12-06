@@ -1094,6 +1094,10 @@ www.deviantart.com##section.ail3hi:has([href="https://www.deviantart.com/dreamup
 ! Explain button
 www.diffchecker.com##button.bg-surface-purple:has([clip-path="url(#sparkle_svg__a)"])
 
+! === DigitalCultures ===
+! Navbar - Chatbot
+digitalcultures.net##.menu-item:has(> [href="/chatbot/"])
+
 ! === Dinosaur Pictures ===
 ! -- https://dinosaurpictures.org/Niobrarasaurus-pictures
 ! Enable setting to hide AI-generated images (https://dinosaurpictures.org/how-we-use-ai)
