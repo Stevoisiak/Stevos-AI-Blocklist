@@ -1896,6 +1896,14 @@ gitlab.com#?#[data-testid="whats-new-article-toggle"]:has-text(GitLab Duo):upwar
 ! "View summarize" button
 gitlab.com##.btn:has(> svg[data-testid="tanuki-ai-icon"])
 
+! -- https://docs.gitlab.com/topics/set_up_organization/
+! Markdown copy button
+! * Remove "Copy for LLM"
+docs.gitlab.com##.copy-for-llm > div > button.gl-grow
+docs.gitlab.com##.copy-for-llm [data-testid="base-dropdown-toggle"]:style(border-radius: 8px !important; padding: 0px !important)
+! * Dropdown contents
+docs.gitlab.com##[data-testid="disclosure-content"] > .gl-border-t-dropdown-divider:has([href^="https://claude.ai/new?q="])
+
 ! === GitShare ===
 ! Header - Artifacts
 gitshare.me##nav > [href="/artifacts"]

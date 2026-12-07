@@ -390,6 +390,17 @@ gitlab.com##.timeline-entry:has(.note-header-info [data-username="GitLabDuo"])
 ! Participants - GitLab Duo
 gitlab.com##.participants [data-username="GitLabDuo"]
 
+! -- https://docs.gitlab.com/
+! Gitlab Duo card
+docs.gitlab.com##[href="/user/gitlab_duo/"]:has(> .card)
+
+! -- https://docs.gitlab.com/topics/set_up_organization/
+! Header - Gitlab Duo & Agent
+docs.gitlab.com##.subheader-menu > li:has(> [href="/user/gitlab_duo/"]:not(.active))
+docs.gitlab.com##.subheader-menu > li:has(> [href="/orbit/"]:not(.active))
+! Markdown copy button
+docs.gitlab.com##.copy-for-llm
+
 ! === Gizmodo ===
 ! Navbar AI category
 gizmodo.com##[aria-label="Quick Links"] [href="https://gizmodo.com/tech/artificial-intelligence"]
