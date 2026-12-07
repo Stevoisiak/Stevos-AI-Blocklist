@@ -2409,11 +2409,9 @@ www.google.*##[jscontroller="DyTeib"]
 ! Footer - Promo text for AI tools
 www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_campaign=bottom-footer"]
 
-! -- https://www.google.com/?sa=X (mobile)
-!#if ext_ublock
+! -- https://www.google.com/ (mobile)
 ! Placeholder "Ask Google" text in focused search bar
-www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]:remove-attr(placeholder)
-!#endif
+www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]::placeholder
 
 ! -- https://www.google.com/search?q=Why+are+we+here
 ! "AI Mode" tab in navbar
@@ -4805,14 +4803,12 @@ www.theinformation.com###ti-footer li:has(> [href="/deep-research"])
 
 ! === The New Stack ===
 ! -- https://thenewstack.io/search/
+! Search overview
 ||thenewstack.io/no-cache/vertex-answer/$xhr,1p
 thenewstack.io###tns-search-overview
 thenewstack.io##.search-disclaimer
-!#if ext_ublock
-thenewstack.io##.search-input[placeholder="This is AI-powered search. Type a prompt."]:remove-attr(placeholder)
-!#else
-thenewstack.io#%#//scriptlet('remove-attr', 'placeholder', '.search-input[placeholder="This is AI-powered search. Type a prompt."]')
-!#endif
+! Placeholder search text
+thenewstack.io##.search-input[placeholder="This is AI-powered search. Type a prompt."]::placeholder
 ! Remove AI sparkles from search icon
 thenewstack.io##.masthead-search-icon path[d^="M18 4a4 4 0 0 0-4 4 4 4 0"]
 
