@@ -2306,6 +2306,9 @@ www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askma
 www.google.com##li:has(> [jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
+! Location - Review summary (+ blank space)
+www.google.com##.elaCHf[data-report-this-summary-url]
+www.google.com##.AyRUI:has(+ .elaCHf[data-report-this-summary-url])
 
 ! === Google Meet ===
 ! -- https://meet.google.com/landing?hs=193&pli=1
