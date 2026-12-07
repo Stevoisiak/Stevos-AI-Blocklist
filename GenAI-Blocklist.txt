@@ -798,6 +798,10 @@ platform.claude.com##.ikp-ai-search-input-group > [data-part="view_toggle"]
 ! Markdown dropdown menu - Chat in Claude.ai
 platform.claude.com##[role="menu"][data-side="bottom"] [role="menuitem"]:has([data-cds="Spark"])
 
+! === Cloudflare Dashboard ===
+! Agent setup ad
+dash.cloudflare.com##div[data-sentry-component="CopyPromptButtonInner"]
+
 ! === CodeAI ===
 ! -- https://code.org/en-US
 ! Navbar - Hour of AI
