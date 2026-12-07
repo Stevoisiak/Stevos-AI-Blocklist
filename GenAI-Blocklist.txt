@@ -1854,7 +1854,7 @@ docs.github.com##[data-testid="toggle-search"][aria-label="Search or ask Copilot
 !   and the search bar text is in English, change the placeholder text to "Search"
 docs.github.com#%#//scriptlet('trusted-set-attr', 'input[placeholder="Search or ask Copilot"]', 'placeholder', 'Search')
 ! * Otherwise, remove the placeholder text
-docs.github.com##input[aria-controls="search-suggestions-list"][placeholder~="Copilot"]:remove-attr(placeholder)
+docs.github.com##[data-testid="overlay-search-input"][placeholder~="Copilot"]::placeholder
 ! "Ask Copilot" autocomplete suggestions in search bar
 docs.github.com##[data-testid="ai-autocomplete-suggestions"]
 docs.github.com##[data-component="ActionList.Divider"]:has(+[data-testid="ai-autocomplete-suggestions"])
