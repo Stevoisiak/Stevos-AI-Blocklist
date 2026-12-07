@@ -5854,6 +5854,11 @@ allporncomic.com##.menu-item:has(> [href="https://s.zlink7.com/v1/d.php?z=560553
 ! Genres > AI Gen
 allporncomic.com##.genres__collapse .col-6.col-sm-4.col-md-2:has(> [href="https://allporncomic.com/porncomicgenre/ai-gen/"])
 
+! === Anime Hentai Hub (NSFW) ===
+! Navbar categories
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/blog/how-to-create-a-custom-ai-deepfake/"])
+animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/ai-generated-porn/your-guide-to-ai-girlfriend-apps-and-sites/"])
+
 ! === AnimeIDHentai (NSFW) ===
 ! AI GF promo banner
 animeidhentai.com###promo-topbar
