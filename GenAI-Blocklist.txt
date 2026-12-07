@@ -1114,16 +1114,27 @@ dinosaurpictures.org##.featured-dino-row.ai-alt {display: flex !important}
 
 ! === Docker ===
 ! -- https://docs.docker.com/
-! Header - State of AI Agents report
-docs.docker.com,hub.docker.com###docker-announcement-bar:has([href="https://www.docker.com/resources/the-state-of-agentic-ai-white-paper/"])
-! Navbar - Gordon button
-docs.docker.com##[data-tooltip-wrapper]:has(> [aria-describedby="gordon-tooltip"])
-! "Ask anything about docker" chatbox
-docs.docker.com##section:has(input[placeholder="Ask anything about Docker and get instant answers…"])
+! Header - AI & agents
+docs.docker.com##nav > [href="/c/ai/"]
+! Header - Remove "or ask" from search bar
+docs.docker.com##.search-trigger > .ui-icon + span:style(font-size: 0px !important)
+docs.docker.com##.search-trigger > .ui-icon + span::after:style(content: "Search      "; white-space: pre; font-size: 14px !important;)
+! Search focused - Ask Docker suggestion
+docs.docker.com##.search-ask
+! Gordon chat window
+docs.docker.com###gordon-chat
+||ai-backend-service.docker.com/$xhr,domain=docs.docker.com
+! Homepage ask box - Remove non-searching fuctionality 
+docs.docker.com##[for="home-query"]::before:style(content: "Search documentation"; font-size: 0.875rem !important)
+docs.docker.com##[for="home-query"]:style(font-size: 0px !important)
+docs.docker.com##.ask-button
+docs.docker.com###home-query::placeholder
 
-! -- https://docs.docker.com/get-started/docker-overview/
-! "Ask Gordon" below article title
-docs.docker.com##[onclick="askGordon()"]
+! -- https://docs.docker.com/desktop/release-notes/
+! Ask Docker at top of article
+docs.docker.com##[marlin-action="ask-gordon-button"]
+! Sticky "ask question" prompt
+docs.docker.com##.ask-dock
 
 ! -- https://hub.docker.com/
 ! Navbar - Gordon AI button

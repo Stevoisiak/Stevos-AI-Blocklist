@@ -218,15 +218,19 @@ www.deviantart.com#?#section.Q6QePr:has-text(Create AI images and video)
 dinosaurpictures.org###images > .ai-hidden-notice
 
 ! === Docker ===
+! -- https://docs.docker.com/
 ! Footer - LLM text files
 docs.docker.com##footer [href="/llms.txt"]
 docs.docker.com##footer [href="/llms-full.txt"]
+! Card for AI & agents
+docs.docker.com##li:has(> .home-section-card[href="/c/ai/"])
+docs.docker.com##.home-sections > ul:style(grid-template-columns: repeat(2, minmax(0, 1fr)) !important)
+! Footer - AI Governance
+docs.docker.com##.footer-column li:has(> [href="/ai/governance/"])
 
-! -- https://docs.docker.com/get-started/docker-overview/
-! AI article category in sidebar
-docs.docker.com#?#.navbar-group-font-title:has-text(AI and agents):upward(1)
-! Copy as Markdown buttons
-docs.docker.com##article > .lg\:block:has([marlin-action="copy-markdown-button"])
+! -- https://docs.docker.com/desktop/release-notes/
+! Copy markdown buttons at top of article
+docs.docker.com##.page-actions
 
 ! === Dropbox ===
 ! -- https://www.dropbox.com/ (logged out)
