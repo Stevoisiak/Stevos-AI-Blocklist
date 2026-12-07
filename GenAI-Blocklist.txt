@@ -799,6 +799,8 @@ platform.claude.com##.ikp-ai-search-input-group > [data-part="view_toggle"]
 platform.claude.com##[role="menu"][data-side="bottom"] [role="menuitem"]:has([data-cds="Spark"])
 
 ! === Cloudflare Dashboard ===
+! Header - Ask AI
+dash.cloudflare.com##[data-sentry-component="AskAIButton"]
 ! Agent setup ad
 dash.cloudflare.com##div[data-sentry-component="CopyPromptButtonInner"]
 
