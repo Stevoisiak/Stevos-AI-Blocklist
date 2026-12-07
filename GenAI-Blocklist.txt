@@ -6023,7 +6023,7 @@ hanime.xxx##.footer_text:has([href^="https://pornhaven.ai/"])
 
 ! === HD Porn Comics (NSFW) ===
 ! AI buttons in navbar
-hdporncomics.com###menu-item-231575, #menu-item-201810, #menu-item-212294
+hdporncomics.com##.menu-item-object-custom:has(> [title^="AI "])
 ! AI ad in "Latest Updates"
 hdporncomics.com##[data-ad-injected="true"]:has(> [href^="https://a.neurogrid7.com/"])
 ! Comics by tag
