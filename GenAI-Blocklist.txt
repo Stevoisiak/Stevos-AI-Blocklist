@@ -6089,9 +6089,7 @@ hentaihaven.xxx##.bg-border:has(+ section > div > [href^="https://pornhaven.ai/"
 ! === Hentai Moon (NSFW) ===
 ! Header
 hentai-moon.com##li:has(> [href^="https://crushon.ai/"])
-hentai-moon.com##li:has(> [alt="AI Hentai"])
-hentai-moon.com##li:has(> [alt="Undress AI"])
-hentai-moon.com##li:has(> [href^="https://www.ggptnetwork.com/"])
+hentai-moon.com##li:has(> [alt~="AI"i])
 ! Navbar
 hentai-moon.com##li:has(> [href^="https://secrets.ai/"])
 ! Ad
