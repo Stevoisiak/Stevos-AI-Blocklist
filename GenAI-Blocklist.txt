@@ -6048,6 +6048,12 @@ hdtube.porn##.navigation__item:has(> [title="AI Porn"])
 hqporner.com###nav li:has([href="https://a.adtng.com/get/10016658"])
 hqporner.com###nav li:has([href="https://s.zlink7.com/v1/d.php?z=5235600"])
 
+! === hentai.name (NSFW) ===
+! Header - AI Tools
+www.hentai.name##li:has(> [href="/image-generator/"])
+! * mobile
+www.hentai.name##.menu > [href="/image-generator/"]
+
 ! === Hentai Force (NSFW) ===
 ! Undress AI
 hentaiforce.net##.hf-btn-special-wrapper:has(> [href="https://rr.rndomnm.com/690336accecc7071a1ff0961"])

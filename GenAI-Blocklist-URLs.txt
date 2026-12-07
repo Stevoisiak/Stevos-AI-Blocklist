@@ -231,5 +231,6 @@
 ||xstory.app^$document
 
 ! Specific URLs (NSFW)
+||hentai.name/image-generator^$document
 ||sankakucomplex.com/ai/create^$document
 ||sankakucomplex.com/companions^$document
