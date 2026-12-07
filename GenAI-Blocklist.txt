@@ -6434,6 +6434,10 @@ chan.sankakucomplex.com##.companion-carousel
 ! * Covers homepage, search, and post view
 chan.sankakucomplex.com##.carousel:has(h5 > [href="https://get.sankaku.plus/"])
 
+! === SaradaHentai (NSFW) ===
+! Header - AI Generated
+saradahentai.com##.menu-item:has(> [href="https://saradahentai.com/tag/ai-generated/"])
+
 ! === Scrolller (NSFW) ===
 ! AI Jerk Off
 scrolller.com##.index-module__fNZuDa__container[href="https://trk.scrolller.com/b5fb9e68-dccb-4e9c-a514-9b514cfdaf7f"]
