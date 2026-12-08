@@ -2367,6 +2367,7 @@ www.google.*##.ECfIkf
 www.google.*##.FyY3Xc.vxrFsc
 
 ! Remove AI hyperlinks from Google Doodle Logos
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/61
 !#if ext_ublock
 ! * Desktop
 www.google.*##a[href*="&udm=50"]:has(#hplogo):remove-attr(href)
@@ -2382,6 +2383,7 @@ www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
 !#endif
 
 ! Search bar - Revert AI tools plus icon (+) to magnifying glass
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/161
 ! * Desktop
 www.google.*##[action="/search"] .XCTQH:has(.G4cWGb.z1asCe) {pointer-events: none !important}
 www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe {height: 20px !important; line-height: 20px !important; width: 20px !important} 
@@ -2400,6 +2402,7 @@ www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] 
 ! * Desktop, appears after typing in search bar
 www.google.*##.pUM3Jb
 ! * Mobile
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/303
 www.google.*##.xOchs
 www.google.*##button.EX3c2d.Cq58Jd:has([d^="M740-560q-6,0-8-6q-16-61-60"])
 
@@ -2412,6 +2415,7 @@ www.google.*##.plR5qb.VzUPFe.Sw4CSc .bvUkz {animation: none !important}
 
 ! Search bar - Autocomplete suggestions
 ! * JSONPath v2 compatible
+! * https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/102
 www.google.*##+js(json-edit, $..[?@.zp.udm=="50"])
 www.google.*##+js(json-edit, $..[?@[?@.zf==86]])
 ! * Backup cosmetic filter for mobile
@@ -2454,7 +2458,7 @@ www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms]):has(#oFNiHe:empt
 ! * Blank space when in middle of search results (Ex: https://www.google.com/search?q=stevo%27s+genai+blocklist)
 www.google.*##.ULSxyf:has(> .MjjYud > .SePcAf[data-tma="80"] [data-attnms])
 ! * Fix conflict with laylavish's AI blocklist
-!   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/52
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/52
 www.google.com#@#.YzCcne:remove()
 ! Web Guide
 ! * Only applies if Web Guide is enabled in Google Labs
@@ -2479,10 +2483,13 @@ www.google.*##[data-value="gen_ai_media_watermarking"]
 ! Non-AI pieces like images can stay, but use :has() to make sure the actual AI element is something we caught in other filters
 ! * Desktop
 !   TODO: Trusted filter to move ⋮ menu down and remove empty space
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/276
 www.google.*###rcnt:has([data-attnms]) .Ws2DOe .Y2jOfb
 ! * Mobile
 www.google.com##.MjjYud:has(+ .MjjYud [data-attnms]) [data-prvwid="HEADER"] > .Ws2DOe
+
 ! "Things to know" and "People also ask" sections
+! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/30
 ! * First filter hides list items, .cUnQKe hides header if all items are AI, .ULSxyf hides extra space if needed
 ! * Extra sanity checks on child elements of .ULSxyf to avoid overfiltering. (Example: https://www.google.com/search?q=world+cup+standing)
 ! * Adapted from this thread (https://www.reddit.com/r/uBlockOrigin/comments/1u2k877/hiding_googles_things_to_know_section_if_all/)
