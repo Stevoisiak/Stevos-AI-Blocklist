@@ -2466,6 +2466,8 @@ www.google.*##.oGdvd
 ! Transient "AI Mode experience" promo dialog for Google app (mobile)
 www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
 
+! - AI Mode sidebar
+!   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
 ! Sidebar (closed) - New thread button
 ! * 2 filters for before & after page load
 www.google.*##button[data-lhsb="new"]
@@ -2477,6 +2479,9 @@ www.google.*###aim-lhs-panel-threads-view-container
 ! Sidebar - Settings (AI mode public links/Media watermarking)
 www.google.*##[data-value="manage_public_links"]
 www.google.*##[data-value="gen_ai_media_watermarking"]
+! Hide sidebar on homepagem since we don't need the Google logo homepage link.
+www.google.*##html:has(#hplogo) .X1pLC.O1wTmf
+www.google.*##html:has(#hplogo):has(.X1pLC.O1wTmf) .plsC5e {margin-left: 0px !important}
 
 ! -- https://www.google.com/search?q=caine
 ! AI Overview header logo
