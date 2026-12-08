@@ -1502,6 +1502,9 @@ firstpost.com###ia-search
 
 ! === Food Network ===
 ! -- https://www.foodnetwork.com/recipes/alton-brown/baked-macaroni-and-cheese-recipe-1939524
+! Floating button
+www.foodnetwork.com##.a-Cta-assistant-float
+www.foodnetwork.com##.a-Cta--assistant-inline
 ! Review summary
 www.foodnetwork.com##.reviewsSummary
 
