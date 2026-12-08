@@ -2171,6 +2171,8 @@ docs.google.com##.waffle-unified-formula-help-gemini-button-only
 docs.google.com##.waffleGriddySuggestionsBubbleGeminiUi
 ! Bottom bar - Canvas menu
 docs.google.com##.docs-sheet-canvas-button
+! Bottom bar - Add canvas button
+docs.google.com##.docs-sheet-add-canvas-button
 
 ! - Table options (Menubar > Insert > Pre-built tables)
 ! "Help me create a table" button
