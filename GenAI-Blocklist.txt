@@ -4017,6 +4017,10 @@ www.plugshare.com###review-summary
 www.plugshare.com###reviews-summary
 www.plugshare.com###checkins-summary
 
+! === Pngtree ===
+! Navbar - AI Tools
+pngtree.com##[data-huejs="headnav-1top-aitools"]
+
 ! === pnpm ===
 ! -- https://pnpm.io/motivation
 ! Copy Page - "Open in" AI
