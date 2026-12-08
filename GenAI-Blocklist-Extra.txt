@@ -1,5 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Stevo's AI Blocklist (Extra)
+! Description: Extra AI filters that are stricter, subjective, or more prone to website breakage. Use alongside base AI blocklist.
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/Stevoisiak/Stevos-AI-Blocklist
 ! Author: Stevoisiak

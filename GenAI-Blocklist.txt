@@ -1,5 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Stevo's AI Blocklist
+! Description: Blocks website features which use Generative AI & content labeled as AI Generated.
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/Stevoisiak/Stevos-AI-Blocklist
 ! Author: Stevoisiak
