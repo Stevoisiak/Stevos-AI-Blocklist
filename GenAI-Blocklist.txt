@@ -2170,7 +2170,7 @@ docs.google.com##.extendTableControlsOverlayIconContainer:has(> .extendTableCont
 docs.google.com##.geminiFixButtonWrapper
 ! Formula suggestion box - Generate formula
 docs.google.com##.waffle-unified-formula-help-gemini-button-only
-! Sggestion box - Fix all formula errors
+! Suggestion box - Fix all formula errors
 docs.google.com##.waffleGriddySuggestionsBubbleGeminiUi
 ! Bottom bar - Canvas menu
 docs.google.com##.docs-sheet-canvas-button
