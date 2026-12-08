@@ -1136,6 +1136,10 @@ docs.docker.com##[for="home-query"]::before:style(content: "Search documentation
 docs.docker.com##[for="home-query"]:style(font-size: 0px !important)
 docs.docker.com##.ask-button
 docs.docker.com###home-query::placeholder
+!#if env_safari
+! https://github.com/AdguardTeam/AdguardForiOS/issues/2596
+docs.docker.com#%#//scriptlet('remove-attr', 'placeholder', '#home-query')
+!#endif
 
 ! -- https://docs.docker.com/desktop/release-notes/
 ! Ask Docker at top of article
@@ -2442,6 +2446,10 @@ www.google.*##[role="contentinfo"] [href^="https://ai.google/"][href$="&utm_camp
 ! -- https://www.google.com/ (mobile)
 ! Placeholder "Ask Google" text in focused search bar
 www.google.*##textarea[enterkeyhint="search"][placeholder="Ask Google"]::placeholder
+!#if env_safari
+! https://github.com/AdguardTeam/AdguardForiOS/issues/2596
+www.google.*#%#//scriptlet('remove-attr', 'placeholder', 'textarea[enterkeyhint="search"][placeholder="Ask Google"]')
+!#endif
 
 ! -- https://www.google.com/search?q=Why+are+we+here
 ! "AI Mode" tab in navbar
@@ -4857,6 +4865,10 @@ thenewstack.io###tns-search-overview
 thenewstack.io##.search-disclaimer
 ! Placeholder search text
 thenewstack.io##.search-input[placeholder="This is AI-powered search. Type a prompt."]::placeholder
+!#if env_safari
+! https://github.com/AdguardTeam/AdguardForiOS/issues/2596
+thenewstack.io#%#//scriptlet('remove-attr', 'placeholder', '.search-input[placeholder="This is AI-powered search. Type a prompt."]')
+!#endif
 ! Remove AI sparkles from search icon
 thenewstack.io##.masthead-search-icon path[d^="M18 4a4 4 0 0 0-4 4 4 4 0"]
 
