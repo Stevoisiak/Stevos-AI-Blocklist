@@ -962,6 +962,11 @@ www.theverge.com##[aria-label="Drawer Navigation"] li:has(> [aria-label="Collaps
 ! "Latest from AI" section
 www.theverge.com##.duet--homepage--category-shelf:has(.sh1kne0[href="/ai-artificial-intelligence"])
 
+! === Thunderstore ===
+! -- https://thunderstore.io/c/balatro/
+! Mods tagged as ai-generated
+thunderstore.io##.card-package:has(.tag[href="/c/balatro/?includedCategories=2273"])
+
 ! === Time ===
 ! -- https://time.com/
 ! AI category in header
