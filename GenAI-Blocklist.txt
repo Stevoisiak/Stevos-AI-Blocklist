@@ -5659,8 +5659,8 @@ www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 www.youtube.com##.you-chat-entrypoint-button
 ! * Overflow ... menu if window size is too small
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
-! * Mobile (hide with style to work around like buttons being hidden, see https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335)
-m.youtube.com##.you-chat-entrypoint-button {position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important}
+! * Currently broken on mobile. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
+! m.youtube.com##.you-chat-entrypoint-button
 ! Floating "Ask about this video" button over video
 www.youtube.com##.ytp-suggested-action-badge[aria-label="Ask about this video"]
 ! (mobile) "Summarize the video" bar when description is open
