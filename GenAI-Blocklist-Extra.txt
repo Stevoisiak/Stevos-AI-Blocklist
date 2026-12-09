@@ -606,6 +606,11 @@ www.instagram.com##+js(json-edit, $..[?@.node..ai_label_info.gen_ai_detection_me
 ! AI image filter options if "None" has been selected
 kagi.com##.dropdown.filter-item:has(>.dd-list[data-name="ai"] .inner-label[aria-current="true"]:not([href*="&ai="]))
 
+! === Kotaku ===
+! Top Games section
+! * Sometimes featured games have AI cover art
+kotaku.com##[data-mrf-recirculation="home-top-games"]
+
 ! === Live Science ===
 ! Navbar > Technology > Artificial Intelligence
 www.livescience.com##.meganav-item__link[data-before-rewrite-localise="/technology/artificial-intelligence"]
