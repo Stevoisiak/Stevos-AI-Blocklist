@@ -2411,7 +2411,7 @@ www.google.*##.pUM3Jb
 ! * Mobile
 !   https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/303
 www.google.*##.xOchs
-www.google.*##button.EX3c2d.Cq58Jd:has([d^="M740-560q-6,0-8-6q-16-61-60"])
+www.google.*##button.EX3c2d.Cq58Jd
 
 ! Search bar - "AI Mode" button
 ! * Use :not() because AI button may transform into regular search button after typing search query
