@@ -1504,7 +1504,7 @@ firstpost.com###ia-search
 ! -- https://www.foodnetwork.com/recipes/alton-brown/baked-macaroni-and-cheese-recipe-1939524
 ! Review summary
 www.foodnetwork.com##.reviewsSummary
-! Floating button
+! Floating Cooking Assistant button
 www.foodnetwork.com###ai-cooking-assistant
 
 ! === Font Awesome ===
