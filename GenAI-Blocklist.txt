@@ -5353,7 +5353,7 @@ editor.wix.com##[data-hook="start-screen-generation-container"]
 ! === WhatsApp ===
 ! -- https://web.whatsapp.com/ (Main page - logged in)
 ! Right window - "Ask Meta AI" panel (below "download WhatsApp for Windows")
-web.whatsapp.com##section.x6egj2d.xh8yej3.x5yr21d.x2b8uid.x6s0dn4.xl56j7k.x78zum5.xdt5ytf > div.x78zum5 > button.x2b8uid.xyi3aci.xwf5gio.x1p453bz.x1suzm8a.xtnn1bt.x9v5kkp.xmw7ebm.xrdum7p.x-default-marker:has(> div > img._ao3e)
+web.whatsapp.com##[data-testid="intro-panel-empty-state-action-tile-group"] > div.xl56j7k:has(#WDSIconWdsIcLogoMetaAiColor__b)
 
 ! Left sidebar - Muse + separator
 web.whatsapp.com##[data-testid="navbar-primary-section"] > div > div:has([data-navbar-item][aria-label="Muse"])
