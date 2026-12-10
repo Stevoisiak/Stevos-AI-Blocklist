@@ -79,6 +79,11 @@ www.android.com###ai-on-android
 ! Header - Try Claude button
 www.anthropic.com##.nav_links_item:has([data-cta-copy="Try Claude"])
 
+! == Apple ==
+! -- https://developer.apple.com/documentation/virtualization/installing-macos-on-a-virtual-machine
+! Copy Markdown button
+developer.apple.com##.copy-page-nav-item
+
 ! === Ars Technica ===
 ! AI category in header
 arstechnica.com###site-header [href="https://arstechnica.com/ai/"]
