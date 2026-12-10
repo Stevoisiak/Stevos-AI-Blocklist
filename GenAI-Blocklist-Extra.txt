@@ -612,10 +612,6 @@ www.infomaniak.com##.bg-euria-light
 www.instagram.com##+js(json-edit, $..[?@.node..ai_label_info.gen_ai_detection_method], , propsToMatch, /graphql/query)
 !#endif
 
-! === Kagi ===
-! AI image filter options if "None" has been selected
-kagi.com##.dropdown.filter-item:has(>.dd-list[data-name="ai"] .inner-label[aria-current="true"]:not([href*="&ai="]))
-
 ! === Kotaku ===
 ! Top Games section
 ! * Sometimes featured games have AI cover art
