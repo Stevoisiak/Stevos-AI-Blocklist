@@ -13,7 +13,7 @@ Available for PC/Linux ([Firefox](#firefox-desktop), [Chrome](#google-chromemicr
 * Reddit Answers and recommended posts from AI subreddits
 * Facebook's AI chat
 * TikTok videos tagged as AI-generated
-* X/Twitter's Grok buttons, posts from Grok, and posts with "made with AI" label
+* X/Twitter's Grok buttons and promos
 
 ## Image comparison
 

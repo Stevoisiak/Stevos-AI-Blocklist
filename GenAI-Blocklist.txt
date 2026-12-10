@@ -1424,12 +1424,6 @@ www.facebook.com##[role="presentation"] .x1jx94hy.x1obq294.x5a5i1n.xde0f50.x15x8
 ! Comment summary
 www.facebook.com##.m.displayed[data-mcomponent="MContainer"]:has(> div > div > [data-mcomponent="ServerImageArea"] > [src="https://static.xx.fbcdn.net/rsrc.php/y-/r/Ib87vxW-sT9.webp"])
 
-! -- https://www.facebook.com/permalink.php?story_fbid=pfbid0nM3EdTKDBTXFnxftmhzgX2HRaESqcBoNXDHTFCo3oq8u716VFg2mUp9PLykieQPfl&id=61588534388215
-! Post with AI info disclaimer (disclosed by user)
-! * Won't hide posts if linked directly
-www.facebook.com##[role="main"] .x17zd0t2 > [role="button"]:has-text(/(AI info|AI content)/):upward(.x1n2onr6.xh8yej3.x1ja2u2z):upward(3)
-! TODO: Hide posts with AI detected by FB (... context menu > AI Content) 
-
 ! -- https://www.facebook.com/help/437430672945092/
 ! Suggestion chips for AI assistant
 www.facebook.com##[role="main"] .x9f619.x1n2onr6.x1ja2u2z.x78zum5.xdt5ytf.x2lah0s.x193iq5w:has(> .xsag5q8.xz9dl7a [data-type="hscroll-child"] [aria-label="Meta AI icon"])
@@ -5456,20 +5450,6 @@ x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction
 x.com##aside[aria-label="Get Grok Bot with X Premium"]
 x.com##.css-175oi2r:has(> .r-kemksi.r-1ifxtd0 > aside > [href="https://grok.com/imagine?referring_page=home_sidebar_grok_promo"])
 x.com##.css-g5y9jx.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has(> aside [href^="https://grok.com/"])
-
-! -- Hiding specific tweets
-! * Also hides "is this post relevant to your search" notice
-! Posts with AI art tags
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [data-testid="tweetText"] :is([href^="/hashtag/aiart?"i], [href^="/hashtag/aiartwork?"i], [href^="/hashtag/aiporn?"i], [href="/i/communities/1876728323608338672/hashtag/aiart"i]))
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [data-testid="tweetText"] :is([href^="/hashtag/aiart?"i], [href^="/hashtag/aiartwork?"i], [href^="/hashtag/aiporn?"i], [href="/i/communities/1876728323608338672/hashtag/aiart"i])) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
-! - https://x.com/yee_22_/status/2068659455445873124
-! Posts by or mentioning Grok
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [href="/grok"])
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) [href="/grok"]) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
-! - https://x.com/SpaceX/status/2074243929273250124
-! Tweet with AI label
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) .r-knv0ih [d^="M12.998 1.94c.18 3.015 1.04 5.156 2.473 6.59 1.433"])
-x.com##[data-testid="cellInnerDiv"]:has([data-testid="tweet"]:not([tabindex="-1"]) .r-knv0ih [d^="M12.998 1.94c.18 3.015 1.04 5.156 2.473 6.59 1.433"]) + [data-testid="cellInnerDiv"]:has(.r-cl2sl0.r-2sztyj.r-5kkj8d.r-1bq57o9)
 
 ! -- https://x.com/artsyomni/status/2039107622117183957
 ! Tweet - Explain this post
