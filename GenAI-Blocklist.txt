@@ -5351,7 +5351,7 @@ editor.wix.com##[data-hook="start-screen-generation-container"]
 ! === WhatsApp ===
 ! -- https://web.whatsapp.com/ (Main page - logged in)
 ! Right window - "Ask Meta AI" panel (below "download WhatsApp for Windows")
-web.whatsapp.com###WDSIconWdsIcLogoMetaAiColor__b:upward(9)
+web.whatsapp.com##[data-testid="intro-panel-empty-state-action-tile-group"] > div.xl56j7k:has(#WDSIconWdsIcLogoMetaAiColor__b)
 
 ! Left sidebar - Meta AI + Separator
 web.whatsapp.com##.x1c4vz4f.xs83m0k.xdl72j9.x1g77sc7.x78zum5.xozqiw3.x1oa3qoh.x12fk4p8.xeuugli.x2lwn1j.x1nhvcw1.xdt5ytf.x1cy8zhl.x1277o0a > .x1c4vz4f.xs83m0k.xdl72j9.x1g77sc7.x78zum5.xozqiw3.x1oa3qoh.x12fk4p8.xeuugli.x2lwn1j.x1nhvcw1.x1q0g3np.x1cy8zhl.x100vrsf.x1vqgdyp.xhslqc4.x1ekkm8c.x1143rjc.xum4auv.xj21bgg.x1277o0a.x13i9f1t.xr9ek0c.xjpr12u:has(> span.html-span > button[aria-label="Meta AI"])
