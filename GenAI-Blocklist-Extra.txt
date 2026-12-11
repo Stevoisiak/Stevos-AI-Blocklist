@@ -547,15 +547,6 @@ www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][d
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
 
-! (Experimental) Get rid of AI sidebar
-! - Search results page
-! * Hide sidebar 
-www.google.*##[data-below-delight]
-! * Free up space used by sidebar
-www.google.*##.I4P0zd:remove-class(I4P0zd)
-! * Unhide Google logo (Source: https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi)
-www.google.*##body:has(> [data-below-delight]) .logo:style( display: inline !important; )
-
 ! -- https://www.google.com/search/howsearchworks/
 ! Featured Topics - Generative AI in Search
 www.google.com##.glue-card__horizontal-small[href="https://blog.google/products/search/generative-ai-google-search-may-2024/"]
