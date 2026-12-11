@@ -9,7 +9,7 @@ Available for PC/Linux ([Firefox](#firefox-desktop), [Chrome](#google-chromemicr
 * YouTube's Ask button, video summaries, auto-dubbing, automatic chapters, and 'Super Resolution' upscaling
 * Copilot buttons on GitHub, Bing, Microsoft 365, and Azure Portal
 * Pixiv and DeviantArt images labeled as AI-generated
-* Amazon Rufus and review summaries
+* Amazon Alexa chatbot and review summaries
 * Reddit Answers and recommended posts from AI subreddits
 * Facebook's AI chat
 * TikTok videos tagged as AI-generated
