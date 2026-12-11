@@ -1065,6 +1065,9 @@ m.youtube.com##ytm-rich-section-renderer:has(mini-game-card-view-model)
 ! * Causes a visible page reload when any video is loaded from a URL. Auto-dubbed audio will breifly play before refresh. 
 ! * Filter by paintboth1234 (https://www.reddit.com/r/uBlockOrigin/comments/1npyxsc/comment/ng4kmje/)
 www.youtube.com##+js(trusted-replace-node-text, script, (function serverContract(), if("object"===typeof window.ytInitialPlayerResponse){window.ytInitialPlayerResponse=JSON.parse(JSON.stringify(window.ytInitialPlayerResponse));}(function serverContract(), sedCount, 1)
+! Ask button below video on mobile
+! * Hide with CSS styles to try and avoid buttons getting hidden. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
+m.youtube.com##.you-chat-entrypoint-button {position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important}
 
 ! -- https://www.youtube.com/watch?v=l5NntXg1zOg
 ! Add "Made with AI" notice if AI disclaimer is in description
