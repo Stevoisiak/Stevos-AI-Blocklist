@@ -50,8 +50,8 @@ If the above instructions didn't work, (possibly due to multiple adblockers bein
 5. Enable "Allow User Scripts".
 6. Return to this page and left-click [this link](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt&title=Stevo's%20AI%20Blocklist).
 7. Under "Add custom filter", hit "Next".
-    - (_Recommended_) Check the "Trusted" box.
-8. Click "Add".
+8. Check the "Trusted" box.
+9. Click "Add".
 
 ### Safari (macOS)
 1. Install [AdGuard Mini](https://adguard.com/en/download-extension/safari.html). ([Instructions](https://adguard.com/kb/adguard-mini-for-mac/installation/))
