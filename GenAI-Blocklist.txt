@@ -5908,6 +5908,10 @@ allporncomic.com##.menu-item:has(> [href="https://s.zlink7.com/v1/d.php?z=560553
 ! Genres > AI Gen
 allporncomic.com##.genres__collapse .col-6.col-sm-4.col-md-2:has(> [href="https://allporncomic.com/porncomicgenre/ai-gen/"])
 
+! === AniHentai/ihentai (NSFW) ===
+! Header - AI Hentai
+anihentai.com,ihentai.com##.nav-ai
+
 ! === Anime Hentai Hub (NSFW) ===
 ! Navbar categories
 animehentaihub.com##.menu-item:has(> [href="https://pornguide.blog/blog/how-to-create-a-custom-ai-deepfake/"])
@@ -6223,10 +6227,6 @@ hentaivox.com##.affil-in-content:has([data-value*="AI Porn Video"])
 ! === Hentay (NSFW) ===
 ! Footer - AI Girlfriend Maker
 hentay.co##.menu-item:has(> [href="https://www.luvy.ai"])
-
-! === ihentai (NSFW) ===
-! Header - AI Hentai
-ihentai.com##.nav-ai
 
 ! === InPorn (NSFW) ===
 ! Navbar - AI porn tag
