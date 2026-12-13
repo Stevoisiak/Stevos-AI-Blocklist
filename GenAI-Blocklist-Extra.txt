@@ -326,6 +326,9 @@ argos-ci.com,atomico.gitbook.io,bluebricks.co,boxlang.ortusbooks.com,community.t
 cortex-docs.paloaltonetworks.com##body:has(.page-no-toc) header:has(> .layout-wide\:page-no-toc\:hidden)
 
 ! === GitHub ===
+! -- https://github.com/ (logged out)
+! Header banner for GitHub Copilot Day
+
 ! -- https://github.com/ (Any logged-in GitHub page)
 ! Copilot Settings in user profile icon menu
 github.com##.prc-ActionList-ActionListItem-So4vC:has(> [href="/settings/copilot"])
