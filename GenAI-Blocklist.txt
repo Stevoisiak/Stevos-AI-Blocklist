@@ -1341,6 +1341,11 @@ emojipedia.org##.flex.flex-col.gap-4:has(> .items-center > .Button_btn__p7Xgd[hr
 ! "Buyer highlights"
 www.etsy.com##[data-appears-component-name="reviews_feature_tags"]
 
+! === Eurostars Hotel Company ===
+! AI assistant chatbot
+||guido.holaguest.ai/loader.js$script,domain=www.eurostarshotels.co.uk
+www.eurostarshotels.co.uk##.fn-callGuido
+
 ! === Excel Adept ===
 ! -- https://exceladept.com/suppressing-zero-values-in-pivottables-in-excel/
 ! AI share buttons
