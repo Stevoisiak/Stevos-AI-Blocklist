@@ -114,6 +114,7 @@
 ||search.brave.com/ask^$document
 ||shutterstock.com/ai-image-generator^$document
 ||stackoverflow.com/ai-assist^$document
+||youtube.com/results*&page=ai_search^$document
 
 ! Domains (NSFW)
 ||ai-dreamgirls.com^$document
