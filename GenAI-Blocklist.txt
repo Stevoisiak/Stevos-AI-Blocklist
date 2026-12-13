@@ -5630,6 +5630,9 @@ www.youtube.com##+js(set-constant, ytcfg.data_.EXPERIMENT_FLAGS.enable_ai_search
 ! * Autocomplete suggestions
 www.youtube.com##+js(set-constant, ytcfg.data_.EXPERIMENT_FLAGS.enable_ai_mode_suggest_client, false)
 www.youtube.com##.ytSearchboxComponentAiSuggestionsContainer
+! * "Ask YouTube" autocomplete suggestions on initial focus
+www.youtube.com##+js(set-constant, ytcfg.data_.EXPERIMENT_FLAGS.enable_ai_suggest_web, false)
+www.youtube.com##div:has(> .ytSearchboxComponentSuggestionsHeader)
 ! * Don't shift searchbar upwards when focused
 www.youtube.com##+js(set-constant, ytcfg.data_.EXPERIMENT_FLAGS.enable_ai_searchbox_client_changes, false)
 ! * Don't darken background when search bar is focused
