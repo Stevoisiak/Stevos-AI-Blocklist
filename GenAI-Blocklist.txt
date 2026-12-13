@@ -2626,6 +2626,10 @@ workspace.google.com##.CesChatMessenger_chatMessenger
 workspace.google.com##section[data-module="TemplateLocalizedModuleContainer"]:has(._gemini_1j2q4_140)
 workspace.google.com##section[data-module="TemplateLocalizedModuleContainer"]:has(._gemini_1j2q4_140) + [data-module="TemplateSpacer"]
 
+! -- https://workspace.google.com/products/sheets/
+! Promo banner for Gemini
+workspace.google.com##.Butterbar_initial:has(> [aria-label*="Gemini"])
+
 ! -- https://workspace.google.com/marketplace
 ! "Works with Gemini" app section
 workspace.google.com##.ORSkHc:has([data-appset-type="49"])
