@@ -2490,8 +2490,8 @@ www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
 ! AI Mode sidebar
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
 ! - Homepage
-www.google.*##html:has(#hplogo) .O1wTmf {display: none !important; transition: none !important}
-www.google.*##html:has(#hplogo):has(.O1wTmf) .plsC5e {margin-left: 0px !important; transition: none !important}
+www.google.*##.O1wTmf {display: none !important; transition: none !important}
+www.google.*##html:has(.O1wTmf) .plsC5e {margin-left: 0px !important; transition: none !important}
 ! - Search results page
 ! * Hide sidebar 
 www.google.*##[data-below-delight]
