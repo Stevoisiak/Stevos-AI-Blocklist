@@ -2172,6 +2172,8 @@ docs.google.com##.waffleGriddySuggestionsBubbleGeminiUi
 docs.google.com##.docs-sheet-canvas-button
 ! Bottom bar - Add canvas button
 docs.google.com##.docs-sheet-add-canvas-button
+! Tooltip - Fill with Gemini/Automatically fill cells
+docs.google.com##.waffleMagicFillFillContainer
 
 ! - Table options (Menubar > Insert > Pre-built tables)
 ! "Help me create a table" button
