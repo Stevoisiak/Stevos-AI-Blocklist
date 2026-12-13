@@ -5005,10 +5005,10 @@ www.twilio.com##[data-paste-element="MENU_SEPARATOR"]:has(+ [data-paste-element=
 ! -- https://twitch.tv
 ! AI summary for streams in the sidebar
 twitch.tv##.online-side-nav-channel-tooltip__body--summary div.kamUmt
-twitch.tv##.side-nav-guest-star-tooltip__body--summary>.kamUmt
+twitch.tv##.side-nav-guest-star-tooltip__body--summary > .kamUmt
 ! Disabling the different styling for streams with a an AI summary
 twitch.tv##.online-side-nav-channel-tooltip__body--summary strong.hguFMC:style(font-weight: var(--font-weight-normal) !important;)
-twitch.tv##.online-side-nav-channel-tooltip__body--summary,.side-nav-guest-star-tooltip__body--summary:style(width:unset !important;)
+twitch.tv##.online-side-nav-channel-tooltip__body--summary, .side-nav-guest-star-tooltip__body--summary:style(width:unset !important;)
 
 ! === Udemy ===
 ! -- https://www.udemy.com/
