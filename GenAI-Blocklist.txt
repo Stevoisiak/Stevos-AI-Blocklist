@@ -2129,19 +2129,19 @@ developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.works
 ! === Google Docs ===
 ! Some filters only apply to accounts with a Google Workspace or Google AI subscription
 
-! -- https://docs.google.com/document/u/0/ (Docs)
-! Header - Gemini button
+! -- https://docs.google.com/document/u/0/ (Google Docs)
+! Header - Gemini button (No longer used?)
 docs.google.com###docs-sidekick-gen-ai-promo-button-container
 
-! -- https://docs.google.com/create (Docs)
-! Header - Gemini button (Replaces "Try Gemini" button)
+! -- https://docs.google.com/create (Google Docs)
+! Header - Ask Gemini sparkle icon
 docs.google.com###docs-sidekick-button-container
-! "Help me write" icon in floating menu
+! "Help me write" icon in floating menu (No longer used?)
 docs.google.com##.superfab-aitextgeneratormenu-button
-! Menubar - "Insert" > "Audio buttons"
+! Menubar - "Insert" > "Audio buttons" (No longer used?)
 ! * Two label checks to catch placeholder during page load and finalized button
 docs.google.com##.apps-menuitem:has([aria-label="Audio buttons f5"],[aria-label="Audio buttons New f5"])
-! Menubar - "Tools" > "Audio"
+! Menubar - "Tools" > "Audio" (No longer used?)
 docs.google.com##.apps-menuitem:has([aria-label="Audio f6"], [aria-label="Audio New f6"])
 ! Menubar - "Tools" > "Gemini"
 docs.google.com##.apps-menuitem:has(.goog-menuitem-label[aria-label="Gemini 2"])
@@ -2161,8 +2161,10 @@ docs.google.com##.javascriptMaterialdesignGm3WizDialog-dialog--sheet:has([src="h
 docs.google.com###docs-gemini-menu
 ! Menubar - AI menu options
 docs.google.com##.ai-standard-menu-item
-! Separator next to "Data" > "Analyze Data"
-docs.google.com##.ai-standard-menu-item:has(.docs-icon-performance-auto-18x18) + .goog-menuseparator
+! Menubar - Data - Separator by "Solve an optimization problem"
+docs.google.com##.goog-menu-noaccel .ai-standard-menu-item:has(.docs-icon-editors-ia-lightbulb) + .goog-menuseparator
+! Context menu (right click) - Separator for "Fill column with Gemini"
+docs.google.com##.ai-standard-menu-item:has(.docs-icon-pen-spark-20x20) + .goog-menuseparator
 ! "Summarize this data" button in formula bar
 docs.google.com##.FormulaBarContainerGeminiSummarizeButton
 ! "Insert AI Column Right" icon that appears when hovering last column in a table
@@ -2193,7 +2195,7 @@ docs.google.com###feedback-sentiment-plus-classification-building-block, #expens
 ! Transient notification for "Listen to document summary"
 docs.google.com#?#.appsElementsCalloutTitle:has-text(Listen to document summary):upward(.appsElementsCowCalloutContainer)
 
-! -- https://docs.google.com/presentation/ (Slides)
+! -- https://docs.google.com/presentation/ (Google Slides)
 ! Right sidebar - Slide button
 docs.google.com###content-library-rail-slide-generation-element
 ! Floating "refine" button when selecting a text box
@@ -2211,7 +2213,7 @@ docs.google.com###openSidekickForSlideGenerationButton
 ! * Requires trusted filters
 docs.google.com#%#//scriptlet('trusted-click-element', '.appsElementsGenerativeAiNudgeButtonNudgeDismissButton')
 
-! -- https://docs.google.com/videos/u/0/create (Vids)
+! -- https://docs.google.com/videos/u/0/create (Google Vids)
 ! - "Start a new video" window
 ! "Let's start creating" intro popup - infocards ("Storyboard", "Veo", "AI Avatar")
 docs.google.com##li:has(> .appsDocsGettingStartedEntryPointSelectionViewButton:is(.sketchysmith, .videogen, .avatars))
@@ -2232,7 +2234,7 @@ docs.google.com###video-generation-promo
 ! Header - Promo for AI upsell
 docs.google.com##.javascriptMaterialdesignGm3WizBannerBannerContent[aria-label="Upgrade to unlock higher video generation limits and premium AI capabilities."]
 
-! -- https://docs.google.com/forms/create (Forms)
+! -- https://docs.google.com/forms/create (Google Forms)
 ! Navbar - "Help me create a form" button
 docs.google.com##[data-action-id="freebird-open-help-me-ask-from-icon"]
 ! Navbar - ⋮ menu > "Help me create a form" (small page sizes)
