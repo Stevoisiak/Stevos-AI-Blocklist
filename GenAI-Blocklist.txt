@@ -2153,7 +2153,7 @@ docs.google.com##.appsElementsCalloutIsPrimary.appsElementsCalloutAnchorPaddingC
 ! "Refine" icon in text selection floating menu
 docs.google.com##.inlineFabBubbleContainerRefineButtonContainer
 
-! -- https://docs.google.com/spreadsheets/create (Sheets)
+! -- https://docs.google.com/spreadsheets/create (Google Sheets)
 ! Modal promo for "Drag to fill with Gemini"
 docs.google.com##.javascriptMaterialdesignGm3WizDialog-dialog--sheet:has([src="https://www.gstatic.com/apps/upsell/sheets_magic_drag_without_toolbar.png"])
 ! Menubar - "Gemini"
@@ -2167,6 +2167,8 @@ docs.google.com##.ai-standard-menu-item:has(.docs-icon-performance-auto-18x18) +
 docs.google.com##.FormulaBarContainerGeminiSummarizeButton
 ! "Insert AI Column Right" icon that appears when hovering last column in a table
 docs.google.com##.extendTableControlsOverlayIconContainer:has(> .extendTableControlsOverlayColumnsmithIcon)
+! "Drag to fill with Gemini" icon in bottom left of selected cell box
+docs.google.com##.overlay-container-ltr:has(.waffleMagicDragFillBoxHandle)
 ! Formula suggestion box - Fix
 docs.google.com##.geminiFixButtonWrapper
 ! Formula suggestion box - Generate formula
