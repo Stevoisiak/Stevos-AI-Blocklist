@@ -2439,6 +2439,8 @@ www.google.*##.plR5qb.VzUPFe.Sw4CSc .bvUkz {animation: none !important}
 ! * https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/102
 www.google.*##+js(json-edit, $..[?@.zp.udm=="50"])
 www.google.*##+js(json-edit, $..[?@[?@.zf==86]])
+! * https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/320
+www.google.*##+js(json-edit, $..[?@[?@.zf==112]])
 ! * Backup cosmetic filter for mobile
 www.google.*##.CKtgbd[role="listbox"] > .sbct:has(.cuyMBe:has-text(AI Mode))
 
