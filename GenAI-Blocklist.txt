@@ -5499,18 +5499,20 @@ yacy.net##.navbar-right > li:has(> [href="https://chatgpt.com/g/g-h7fLnaDuI-yacy
 
 ! === Yahoo ===
 ! -- https://www.yahoo.com/
-! Scout button on searchbar
-www.yahoo.com##[aria-label="Search with Yahoo Scout"]
-! AI search suggestion
+! Search bar - Scout button
+www.yahoo.com##[data-uh-scout-ga4-opener]
+! * Smaller window size
+www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
+! Search bar - AI search suggestion
 !#if ext_ublock
 www.yahoo.com##+js(json-edit-fetch-response, v2:$.r[?@.m==89], propsToMatch, /sugg/gossip/gossip-us-fastbreak)
 !#else
 www.yahoo.com##+js(json-prune-fetch-response, $.r[?@.m==89])
 !#endif
-! Yahoo Scout in "More" navbar menu
-www.yahoo.com##[role="menuitem"]:has(> [href^="https://scout.yahoo.com/"])
+! Floating chatbot in bottom-left corner
+www.yahoo.com##.ymp-uh-scout-widget-root
 ! Featured item from from Yahoo Scout below search bar 
-www.yahoo.com###conbar-content > .group:has(.stretched-box[href^="https://scout.yahoo.com"])
+www.yahoo.com##.group:has([data-uh-scout-trigger="conbar"])
 
 ! -- https://www.yahoo.com/news/world/articles/china-cracking-down-ai-companions-113000440.html
 ! Key takeaways
