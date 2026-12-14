@@ -763,6 +763,11 @@ pydantic.dev##.library-card--logfire
 ! * Appeared asking if the article I read was useful
 support.simplifi.quicken.com##[data-testid="notification-preview-container"]:has(> [aria-label*="message notification from Fin"])
 
+! === Qwant ===
+! -- https://www.qwant.com/?q=google
+! "leaving us already?" card for Google - AI feature listing
+www.qwant.com##.-w5ei.Gnp9N._-8E-P.vilWG:has([d^="M17.0007 1.20825 18.3195 3.68108 20.7923"])
+
 ! === Rackspace ===
 ! -- https://docs.rackspace.com/docs/clustering-concepts
 ! "Copy Page" as markdown button
