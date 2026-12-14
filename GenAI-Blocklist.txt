@@ -5543,6 +5543,11 @@ search.yahoo.com##.summary-container:has(> .ai-summary)
 ! Search bar (redirects to Scout AI)
 shopping.yahoo.com##form[role="search"]
 
+! -- https://www.yahoo.com/entertainment/
+! Sidebar - Ask AI
+! * Also on shopping.yahoo.com & tech.yahoo.com
+yahoo.com##.group\/miniSidebarScoutLink 
+
 ! === Yahoo Finance ===
 ! -- https://finance.yahoo.com/
 ! Sidebar - Ask AI switcher
