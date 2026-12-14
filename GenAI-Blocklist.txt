@@ -5550,6 +5550,10 @@ shopping.yahoo.com##form[role="search"]
 ! * Also on shopping.yahoo.com & tech.yahoo.com
 yahoo.com##.group\/miniSidebarScoutLink 
 
+! -- https://tech.yahoo.com/cybersecurity/articles/thousands-visa-mastercard-payment-cards-192500668.html
+! Mid-article AI question suggestions
+tech.yahoo.com###chip-bar
+
 ! === Yahoo Finance ===
 ! -- https://finance.yahoo.com/
 ! Sidebar - Ask AI switcher
