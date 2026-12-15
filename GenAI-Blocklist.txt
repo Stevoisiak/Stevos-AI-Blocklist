@@ -3287,6 +3287,11 @@ www.magnific.com##[data-cy="tools-promo-banner-mcp-cta"]
 ! Ask Mailchimp Assistant
 mailchimp.com##.genAIAssistChatbotModule
 
+! === Mangools ===
+! -- https://mangools.com/blog/search-engines/
+! Summarize article
+mangools.com##.summary_wrapper
+
 ! === Manticore Search ===
 ! -- https://manticoresearch.com/
 ! Search - Ask
