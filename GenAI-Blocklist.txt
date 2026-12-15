@@ -592,10 +592,10 @@ cloud.boldbi.com###bold-ai
 ! Smart filter textbox
 www.booking.com##[data-testid="filters-search-widget"]
 
-! === BR.de ===
+! === BR.de (German) ===
 ! -- https://www.br.de/nachrichten/wissen/news-assistent-das-neue-br24-ki-tool-was-es-kann-was-man-wissen-muss,VOI8fJP
-! Disable news assistant / summarizer
-||embeds-br24.br.de/v2/embed/module/1566676
+! Disable mid-article news assistant / summarizer
+||embeds-br24.br.de/v2/embed/module/1543433$subdocument,domain=www.br.de
 
 ! === Brave Search ===
 ! -- https://search.brave.com/ (General)
