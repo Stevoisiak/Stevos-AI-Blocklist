@@ -181,6 +181,8 @@ www.amazon.*##.a-spacing-top-mini:has(> .ai-branding-icon)
 www.amazon.*##.hero-top-highlights
 ! Question suggestions
 www.amazon.*##.scans-hero-pills-row
+! "Shop by text" Alexa promo
+www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invited.low-intent"])
 
 ! -- https://www.amazon.com/gp/css/order-history
 ! "Ask Alexa about this order" button on order history page
