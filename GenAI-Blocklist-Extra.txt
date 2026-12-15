@@ -468,8 +468,9 @@ design.google##[data-testid="search-bar"]:has(> [name="ai"])
 
 ! === Google Developer Documentation ===
 ! -- https://developer.chrome.com/docs/devtools
-! AI section
-developer.chrome.com##.devsite-landing-row:has(#span-idaidebug-with-aispan)
+! Navbar categories
+developer.chrome.com##tab:has(> [track-name="ai assistance"])
+developer.chrome.com##tab:has(> [track-name="for agents"])
 
 ! === Google Docs ===
 ! -- https://docs.google.com/spreadsheets/create (Sheets)
