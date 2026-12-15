@@ -853,7 +853,7 @@ developer.salesforce.com##doc-content-action-toolbar
 ! LeapSpace carousel item.
 ! * Checks for exactly 2 slides to avoid filtering if the layout changes in the future
 www.sciencedirect.com###bannerCarouselContent > .carousel-slides:has(:last-child:nth-child(2)) > #tabpanel-0:has(> .leapSpace-banner)
-www.sciencedirect.com###bannerCarouselContent > .carousel-slides:has(:last-child:nth-child(2)) > #tabpanel-0:has(> .leapSpace-banner) + #tabpanel-1 {display: block !important}
+www.sciencedirect.com#$##bannerCarouselContent > .carousel-slides:has(:last-child:nth-child(2)) > #tabpanel-0:has(> .leapSpace-banner) + #tabpanel-1 {display: block !important}
 www.sciencedirect.com###bannerCarouselContent .carousel-indicators:has(:last-child:nth-child(2)) > li:nth-child(1):has(>[aria-label="LeapSpace slide"])
 
 ! === Shopify ===

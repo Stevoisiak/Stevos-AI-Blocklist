@@ -46,7 +46,7 @@ www.aberdeencity.gov.uk##a[aria-label="Open Chatbot"]
 ! -- https://helpcenter.getadblock.com/adblock-help-center/how-does-adblock-work
 ! "Use with AI" markdown button text & menu options
 help.adblockplus.org,helpcenter.getadblock.com##ai-actions button > svg:has(> [d="M19 9L20.25 6.25L23 5L20.25 3.75L19 1L17.75 3.75L15 5L17.75 6.25L19 9Z"])
-help.adblockplus.org,helpcenter.getadblock.com##ai-actions button {font-size: 0 !important; column-gap: 0 !important; padding-inline: 6px !important}
+help.adblockplus.org,helpcenter.getadblock.com#$#ai-actions button {font-size: 0 !important; column-gap: 0 !important; padding-inline: 6px !important}
 help.adblockplus.org,helpcenter.getadblock.com##hr:has(+ [value="open-in-chatgpt"])
 help.adblockplus.org,helpcenter.getadblock.com##[value="open-in-chatgpt"]
 help.adblockplus.org,helpcenter.getadblock.com##[value="open-in-claude"]
@@ -204,9 +204,9 @@ health.amazon.com##[data-hcr-token-id="{{health.ai.widget.upsell.banner}}"]
 
 ! === American Banker ===
 ! Re-activate simplified search
-www.americanbanker.com##.arizent-header-search-toggle {display: inline-flex !important}
-www.americanbanker.com##.ar-miso-header-search {display: none !important}
-www.americanbanker.com###arizent-header-search-panel.is-open {display: block !important}
+www.americanbanker.com#$#.arizent-header-search-toggle {display: inline-flex !important}
+www.americanbanker.com#$#.ar-miso-header-search {display: none !important}
+www.americanbanker.com#$##arizent-header-search-panel.is-open {display: block !important}
 
 ! -- https://www.americanbanker.com/search?q=test
 ! AI Answer
@@ -333,11 +333,11 @@ www.autozone.com###custom-reviews-container [data-testid="st-view"]:has(> [data-
 ! "Docs AI" button when search bar is focused
 docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
 ! Remove purple glow from search bar
-docs.aws.amazon.com##div:has(> [data-testid="agentic-search-trigger"]) {background: #bbb !important}
+docs.aws.amazon.com#$#div:has(> [data-testid="agentic-search-trigger"]) {background: #bbb !important}
 ! Remove sparkle from search icon
 !#if !env_safari
-docs.aws.amazon.com##[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] {d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important}
-docs.aws.amazon.com##[data-testid="agentic-search-trigger"] .awsui-icon-sparkle {d: path("") !important}
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] {d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important}
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] .awsui-icon-sparkle {d: path("") !important}
 !#else
 docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.stroke-linejoin-round', 'd', 'm11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z')
 docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.awsui-icon-sparkle', 'd', '')
@@ -439,7 +439,7 @@ www.bing.com##.gbfo_c_bsic_variant:has(> [href^="https://www.bing.com/images/cre
 ! Header - ... → Microsoft 365 → M365 Copilot
 www.bing.com###m365copilot_overflow
 ! Search bar - Plus button + for AI tools
-www.bing.com###hpsbtools-drawer {pointer-events: none !important}
+www.bing.com#$##hpsbtools-drawer {pointer-events: none !important}
 ! "M365" button to the right of search bar
 www.bing.com##.cdxCopilotIconBg
 ! "Image creator" and "Video creator" buttons below search bar
@@ -451,10 +451,10 @@ www.bing.com##+js(json-edit-xhr-response, $.s[?@.t=="AI"], propsToMatch, /AS/Sug
 
 ! -- https://www.bing.com/search?q=test (generic search page)
 ! Search bar - Plus button for AI tools
-www.bing.com##[data-iid="SBAITOOLS"] {pointer-events: none !important; border: none !important}
+www.bing.com#$#[data-iid="SBAITOOLS"] {pointer-events: none !important; border: none !important}
 www.bing.com###sb_option_icon > path {fill: #00000099 !important}
 ! * Icon replacement doesn't work on Safari
-www.bing.com###sb_option_icon > path {d: path("M7.57895 0.710526C11.3723 0.710526 14.4474 3.78563 14.4474 7.57895C14.4474 9.21969 13.872 10.726 12.9122 11.9073L17.555 16.5502C17.8325 16.8277 17.8325 17.2775 17.555 17.555C17.3028 17.8073 16.9081 17.8302 16.6299 17.6238L16.5502 17.555L11.9073 12.9122C10.726 13.872 9.21969 14.4474 7.57895 14.4474C3.78563 14.4474 0.710526 11.3723 0.710526 7.57895C0.710526 3.78563 3.78563 0.710526 7.57895 0.710526ZM7.57895 2.13158C4.57045 2.13158 2.13158 4.57045 2.13158 7.57895C2.13158 10.5874 4.57045 13.0263 7.57895 13.0263C10.5874 13.0263 13.0263 10.5874 13.0263 7.57895C13.0263 4.57045 10.5874 2.13158 7.57895 2.13158Z") !important}
+www.bing.com#$##sb_option_icon > path {d: path("M7.57895 0.710526C11.3723 0.710526 14.4474 3.78563 14.4474 7.57895C14.4474 9.21969 13.872 10.726 12.9122 11.9073L17.555 16.5502C17.8325 16.8277 17.8325 17.2775 17.555 17.555C17.3028 17.8073 16.9081 17.8302 16.6299 17.6238L16.5502 17.555L11.9073 12.9122C10.726 13.872 9.21969 14.4474 7.57895 14.4474C3.78563 14.4474 0.710526 11.3723 0.710526 7.57895C0.710526 3.78563 3.78563 0.710526 7.57895 0.710526ZM7.57895 2.13158C4.57045 2.13158 2.13158 4.57045 2.13158 7.57895C2.13158 10.5874 4.57045 13.0263 7.57895 13.0263C10.5874 13.0263 13.0263 10.5874 13.0263 7.57895C13.0263 4.57045 10.5874 2.13158 7.57895 2.13158Z") !important}
 ! Navbar tabs for "AI Mode" and "Copilot"
 www.bing.com###b-scopeListItem-copilotsearch
 www.bing.com###b-scopeListItem-conv
@@ -536,7 +536,7 @@ app.bitly.com##.ai-create-module
 app.bitly.com##.swiper-slide:has([data-testid="chatgpt"]):has([data-testid="claude"]):has([data-testid="copilot"])
 ! Chat side panel
 app.bitly.com##.chat-side-panel
-app.bitly.com##.layout--wrapper.chat-panel-open {padding-right: inherit !important}
+app.bitly.com#$#.layout--wrapper.chat-panel-open {padding-right: inherit !important}
 
 ! -- https://app.bitly.com/[ID]/analytics/
 ! Analyze with AI button
@@ -546,7 +546,7 @@ app.bitly.com##button[aria-label="Analyze with AI"]
 ! "Find a domain with AI"
 app.bitly.com##.domain-search-type-wrapper
 app.bitly.com##.domain-search-container:has(.search-form-ai)
-app.bitly.com##.domain-search-container:has(.search-form) {display: initial !important}
+app.bitly.com#$#.domain-search-container:has(.search-form) {display: initial !important}
 
 ! -- https://app.bitly.com/[ID]/links/create
 ! Generate back-half button
@@ -632,7 +632,7 @@ www.thebricks.com##.Modal_container__jm1jX
 ! -- https://www.britannica.com/
 ! "Ask the Chatbot" button below search bar
 ! * Use style to prevent navigation arrow from covering other options 
-www.britannica.com##.category-link-CHATBOT {visibility: hidden !important; height: 0 !important; width: 0 !important; padding: 0 !important; margin: 0 !important; font-size: 0 !important}
+www.britannica.com#$#.category-link-CHATBOT {visibility: hidden !important; height: 0 !important; width: 0 !important; padding: 0 !important; margin: 0 !important; font-size: 0 !important}
 
 ! -- https://www.britannica.com/science/star-astronomy
 ! Buttons at top of article
@@ -712,7 +712,7 @@ www.canva.com##[role="list"] > li:has(> [href="https://www.canva.com/business-na
 www.canva.com##button[aria-label="Get help"]
 ! Sidebar - Canva AI
 www.canva.com##.xdz27ya:has(#assistant)
-www.canva.com##.xdz27ya:has(+ .xdz27ya #assistant) {padding-bottom: 32px !important}
+www.canva.com#$#.xdz27ya:has(+ .xdz27ya #assistant) {padding-bottom: 32px !important}
 ! Sidebar > Dream Lab
 ! * Also covers "More" overflow menu
 www.canva.com##nav .x1ghz6dp.x1717udv.xng3xce.xc342km.xe8uvvx.x9dqhi0.x9f619.x1a2a7pz.xdz27ya:has(#dream-lab)
@@ -1112,8 +1112,8 @@ dinosaurpictures.org##+js(set-local-storage-item, hideAiImages, 1)
 ! * Backup CSS for untrusted AdGuard filters
 dinosaurpictures.org###images > .ai-content
 ! * Switch "other" dinosaurs to non-ai Version
-dinosaurpictures.org##.featured-dino-row.ai-content {display: none !important}
-dinosaurpictures.org##.featured-dino-row.ai-alt {display: flex !important}
+dinosaurpictures.org#$#.featured-dino-row.ai-content {display: none !important}
+dinosaurpictures.org#$#.featured-dino-row.ai-alt {display: flex !important}
 
 ! === DiskGenius ===
 ! Floating AI Assistant
@@ -1216,7 +1216,7 @@ duckduckgo.com##[data-testid="ai-toggle"][data-mode="search"]
 ! Search autocomplete - "Ask Duck.ai"
 ! * TODO: This element mentions that pressing Alt+Enter searches with Duck.ai,
 !   so users may get redirected if they press the key combo.
-duckduckgo.com##[class^="inline-ai-search-box-module-scss-module__"][class$="__footerAskWrap"] {visibility: hidden}
+duckduckgo.com#$#[class^="inline-ai-search-box-module-scss-module__"][class$="__footerAskWrap"] {visibility: hidden}
 ! * Mobile
 duckduckgo.com##[class^="stacked-ai-search-box-module-scss-module__"][class$="__suggestionsFooter"]
 ! Transient AI promo below search bar
@@ -1313,9 +1313,9 @@ emojicombos.com##.step-body > div:has(> [href="https://perchance.org/ai-icon-gen
 ! -- https://www.employeenavigator.com/benefits/404
 ! AI Assistant button in bottom right
 ! * Make non-ai hover options visible instead
-www.employeenavigator.com##.help-widget-link-container {opacity: 1 !important; z-index: 2 !important; max-width: 100% !important; position: relative !important}
-www.employeenavigator.com##.help-widget-hover-link {display: none !important}
-www.employeenavigator.com##.help-widget-link.icon-af-comment {display: none !important}
+www.employeenavigator.com#$#.help-widget-link-container {opacity: 1 !important; z-index: 2 !important; max-width: 100% !important; position: relative !important}
+www.employeenavigator.com#$#.help-widget-hover-link {display: none !important}
+www.employeenavigator.com#$#.help-widget-link.icon-af-comment {display: none !important}
 
 ! === eVero ===
 ! -- https://devhome.evero.net/deployments
@@ -1486,14 +1486,14 @@ console.firebase.google.com##helios-entry-point
 console.firebase.google.com##.promo-banner-container:has(> agent-skills-promo-banner)
 ! Next steps with Gemini
 console.firebase.google.com##.custom-message:has(+ dynamic-prompt-cards-section > .prompt-cards [src="//www.gstatic.com/mobilesdk/240328_mobilesdk/gemini_logo_v2_2x.png"])
-console.firebase.google.com##.section-header:has(+ .prompt-cards [src="//www.gstatic.com/mobilesdk/240328_mobilesdk/gemini_logo_v2_2x.png"]) > .section-header-title {visibility: hidden}
+console.firebase.google.com#$#.section-header:has(+ .prompt-cards [src="//www.gstatic.com/mobilesdk/240328_mobilesdk/gemini_logo_v2_2x.png"]) > .section-header-title {visibility: hidden}
 console.firebase.google.com##.prompt-cards:has([src="//www.gstatic.com/mobilesdk/240328_mobilesdk/gemini_logo_v2_2x.png"])
 
 ! -- https://console.firebase.google.com/u/0/project/[id]/hosting/sites/
 ! Ask Gemini button
 console.firebase.google.com##fire-gemini-button
 ! Agent tip banner 
-console.firebase.google.com##fire-ai-agent-banner {visibility: hidden}
+console.firebase.google.com#$#fire-ai-agent-banner {visibility: hidden}
 
 ! === Firstpost ===
 ! ≡ menu > "First AI" button
@@ -1855,7 +1855,7 @@ github.dev###chat\.statusBarEntry:has(.codicon-copilot-unavailable)
 ! Toggle Chat button in header next to search bar
 github.dev##.agent-status-badge-section > .action-container
 ! * Fix spacing on ∨ submenu
-github.dev##.agent-status-badge-section .codicon-chevron-down {margin-left: 0px !important}
+github.dev#$#.agent-status-badge-section .codicon-chevron-down {margin-left: 0px !important}
 ! * Loading placeholder
 github.dev##.command-center .codicon-chat-sparkle
 ! * All chat menu options other than "Learn how to hide AI Features"
@@ -2106,7 +2106,7 @@ console.cloud.google.com##.pcc-zero-state-products > .ng-star-inserted:has(searc
 ! === Google Developer Documentation ===
 ! Remove AI sparkle from search icon
 !#if !env_safari
-developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev##.devsite-search-ai-image path {d: path("M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z") !important}
+developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev#$#.devsite-search-ai-image path {d: path("M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z") !important}
 !#else
 developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.workspace.google.com,web.dev#%#//scriptlet('trusted-set-attr', '.devsite-search-ai-image path', 'd', 'M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z')
 !#endif
@@ -2406,17 +2406,17 @@ www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
 ! Search bar - Revert AI tools plus icon (+) to magnifying glass
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/161
 ! * Desktop
-www.google.*##[action="/search"] .XCTQH:has(.G4cWGb.z1asCe) {pointer-events: none !important}
-www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe {height: 20px !important; line-height: 20px !important; width: 20px !important} 
-www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe path {color: #9aa0a6 !important}
+www.google.*#$#[action="/search"] .XCTQH:has(.G4cWGb.z1asCe) {pointer-events: none !important}
+www.google.*#$#[action="/search"] .XCTQH .G4cWGb.z1asCe {height: 20px !important; line-height: 20px !important; width: 20px !important} 
+www.google.*#$#[action="/search"] .XCTQH .G4cWGb.z1asCe path {color: #9aa0a6 !important}
 !#if !env_safari
-www.google.*##[action="/search"] .XCTQH .G4cWGb.z1asCe path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
+www.google.*#$#[action="/search"] .XCTQH .G4cWGb.z1asCe path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
 !#endif
 ! * Mobile
-www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] {pointer-events: none !important}
-www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {color: #bfbfbf !important}
+www.google.*#$#[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] {pointer-events: none !important}
+www.google.*#$#[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {color: #bfbfbf !important}
 !#if !env_safari
-www.google.*##[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
+www.google.*#$#[action="/search"] .eCAVse[type="button"][aria-haspopup="dialog"] path {d: path("M784-120L532-372q-30,24-69,38t-83,14q-109,0-184.5-75.5T120-580t75.5-184.5T380-840t184.5,75.5T640-580q0,44-14,83t-38,69L840-176l-56,56ZM380-400q75,0 127.5-52.5T560-580T507.5-707.5T380-760T252.5-707.5T200-580t52.5,127.5T380-400Z") !important}
 !#endif
 
 ! Search bar - Sparkling magnifying glass AI icon
@@ -2432,7 +2432,7 @@ www.google.*##button.EX3c2d.Cq58Jd
 ! * .PHjFye indicates icon has finished transforming from AI button
 www.google.*##.plR5qb:not(.VzUPFe.Sw4CSc.PHjFye)
 ! * Cancel gradient animation when button appears
-www.google.*##.plR5qb.VzUPFe.Sw4CSc .bvUkz {animation: none !important}
+www.google.*#$#.plR5qb.VzUPFe.Sw4CSc .bvUkz {animation: none !important}
 
 ! Search bar - Autocomplete suggestions
 ! * JSONPath v2 compatible
@@ -2496,8 +2496,8 @@ www.google.*##body > div > [role="dialog"][aria-describedby="promo_desc_id"]
 ! AI Mode sidebar
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
 ! - Homepage
-www.google.*##.O1wTmf {display: none !important; transition: none !important}
-www.google.*##html:has(.O1wTmf) .plsC5e {margin-left: 0px !important; transition: none !important}
+www.google.*#$#.O1wTmf {display: none !important; transition: none !important}
+www.google.*#$#html:has(.O1wTmf) .plsC5e {margin-left: 0px !important; transition: none !important}
 ! - Search results page
 ! * Hide sidebar 
 www.google.*##[data-below-delight]
@@ -2668,7 +2668,7 @@ www.graphed.com##[data-sentry-component="BlogCTAPdf"]
 ! AI question prompt
 grafana.com##.first-section-class:has([aria-label="Ask AI question input"])
 ! Footer - "Still have questions?"
-grafana.com###marketing-ui-footer .gmui\:xl\:col-span-2:has([alt="Ask AI icon"]) {visibility: hidden}
+grafana.com#$##marketing-ui-footer .gmui\:xl\:col-span-2:has([alt="Ask AI icon"]) {visibility: hidden}
 ! Footer items
 grafana.com##li:has(> [data-plcmt="footer-nav"][href^="/products/cloud/ai-assistant"])
 grafana.com##li:has(> [data-plcmt="footer-nav"][href^="/products/cloud/agent-observability"])
@@ -2690,7 +2690,7 @@ community.grafana.com##.mega-menu__nav > [href^="https://grafana.com/grot/"]
 ! -- https://www.greenpan.us/products/greenpan-restoring-sponge-2-pack
 ! Header - AI Shopping Assistant
 www.greenpan.us##[data-parent="ai-shopping-assistant"]
-www.greenpan.us##.bar_menu .item:has(+ [data-parent="ai-shopping-assistant"]) a {border-right: 0px !important}
+www.greenpan.us#$#.bar_menu .item:has(+ [data-parent="ai-shopping-assistant"]) a {border-right: 0px !important}
 ! Floating Ask AI button & question suggestions 
 ||cdn.spiffy.ai/production/universal-build/envive-injection^$script,domain=www.greenpan.us
 ! Review summary
@@ -2709,7 +2709,7 @@ hwbusters.com##.hwb-ai-root
 ! -- https://www.healio.com/
 ! "Ask Healio AI" banner at top of page
 www.healio.com###healio-ai-banner
-www.healio.com##body {padding-top: 0px !important}
+www.healio.com#$#body {padding-top: 0px !important}
 ! "Healio AI" in navbar
 www.healio.com##.ai-link
 
@@ -2917,7 +2917,7 @@ www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.c
 www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.com/pro/propicks"])
 ! Promo banner for "AI-picked stocks" (No longer used?)
 www.investing.com###promo-strip:has([href^="https://www.investing.com/pro/propicks"])
-www.investing.com###main-header:has(promo-strip [href^="https://www.investing.com/pro/propicks"]) {margin-bottom: 66px !important}
+www.investing.com#$##main-header:has(promo-strip [href^="https://www.investing.com/pro/propicks"]) {margin-bottom: 66px !important}
 ! AI buttons below InvestingPro promo
 www.investing.com##a[href="/pro/propicks"]
 www.investing.com##a[href="/warrenai"]
@@ -3302,7 +3302,7 @@ mathrubhumi.com##.summary-wrapper
 ! === Medscape ===
 ! AI Mode in search bar
 emedicine.medscape.com##.ai-mode-button
-emedicine.medscape.com##.header-row-bottom #search-input {width: 85% !important}
+emedicine.medscape.com#$#.header-row-bottom #search-input {width: 85% !important}
 
 ! -- https://emedicine.medscape.com/article/773203-overview
 ! Ask Medscape AI button
@@ -3753,7 +3753,7 @@ www.newegg.com##.header2021-celeste
 ! Search bar (focused) - Ask Celeste
 www.newegg.com##.header2021-search-sec-ask
 ! Search bar - Remove sparkle from magnifying glass search button
-www.newegg.com##.ico-search-ai::before {content: "" !important}
+www.newegg.com#$#.ico-search-ai::before {content: "" !important}
 ! Floating AI Assistant icon
 www.newegg.com##.floating-robot
 
@@ -3767,7 +3767,7 @@ www.newegg.com##.ai-button
 ! Ask Celeste sidebar/chat widget
 ||www.newegg.com/ai/pin$subdocument,domain=www.newegg.com
 www.newegg.com###ai-side-panel
-www.newegg.com##body.ai-panel-open {padding-right: 0px !important}
+www.newegg.com#$#body.ai-panel-open {padding-right: 0px !important}
 ! Sidebar - Ask Celeste about filters
 www.newegg.com##.plp-side-ask
 
@@ -3792,7 +3792,7 @@ www.news18.com##.aiovwrp
 www.nike.com##.nav-css-1f9nce4:has(> [data-testid="ask-nikeai-search-result"])
 ! De-sparkle search logo
 !#if !env_safari
-www.nike.com###nav-search-icon path {d: path("M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853") !important; stroke: currentColor !important; stroke-width: 1.5 !important; fill: none !important}
+www.nike.com#$##nav-search-icon path {d: path("M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853") !important; stroke: currentColor !important; stroke-width: 1.5 !important; fill: none !important}
 !#else
 www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'd', 'M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853')
 www.nike.com#%#//scriptlet('trusted-set-attr', '#nav-search-icon path', 'style', 'stroke: currentColor !important; stroke-width: 1.5 !important; fill: none !important')
@@ -3834,7 +3834,7 @@ www.nvidia.com##.librarian-genai-summery
 ! Messages about AI search
 www.nvidia.com###librarian-search1 .css-c2iebg > svg
 www.nvidia.com###librarian-search1 .css-c2iebg > .css-12k99am
-www.nvidia.com###librarian-search1 .css-c2iebg {height: unset !important}
+www.nvidia.com#$##librarian-search1 .css-c2iebg {height: unset !important}
 
 ! === NxCode ===
 ! -- https://www.nxcode.io/resources/news/claude-sonnet-4-6-vs-gpt-5-4-coding-comparison-2026
@@ -4123,7 +4123,7 @@ hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-test="StickyAssistantBut
 ! -- https://www.prisjakt.nu/
 ! Search mode switcher
 hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"])
-hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"]) + div:has(> [role="search"]) {border-radius: 32px !important}
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu#$#[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"]) + div:has(> [role="search"]) {border-radius: 32px !important}
 ! Promo card for AI Assistant
 hintaopas.fi##[data-sentry-component="CampaignCard"]:has(> [href="https://hintaopas.fi/teema/shoppingavustaja"])
 prisjagt.dk,prisjakt.nu,prisjakt.no##[data-sentry-component="CampaignCard"]:has(> [href$="/tema/shoppingassistent"])
@@ -4272,7 +4272,7 @@ docs.readme.com##.rm-AskAi-floating-input
 ! Navbar > Learn Python > Code Mentor
 realpython.com##.dropdown-item[href="/mentor/"]
 ! Explore Real Python section > Code Mentor
-realpython.com##.card:has([href="/mentor/"]) {visibility: hidden}
+realpython.com#$#.card:has([href="/mentor/"]) {visibility: hidden}
 
 ! === Real.gr ===
 ! -- https://www.real.gr/kosmos/arthro/mazikes-apelaseis-kai-xechorista-scholeia-gia-prosfyges-to-orama-tou-afd-gia-ti-germania-915609/
@@ -4336,19 +4336,19 @@ www.reddit.com#?#[data-testid="post-recovery-suggested-communities"] a:matches-a
 ! -- https://www.reddit.com/r/valve/comments/1vo1c7q/comment/p3nmcrh/
 ! AI-linked keywords in comments
 ! * Based on https://www.reddit.com/r/uBlockOrigin/comments/1vt6sgy/comment/p4rdpz2/
-www.reddit.com##[slot="comment"] p > a.border-dotted {border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important}
+www.reddit.com#$#[slot="comment"] p > a.border-dotted {border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important}
 www.reddit.com##[slot="comment"] p > a.border-dotted > span:has(> [icon-name="search-sparkle"])
 !#if ext_ublock
 www.reddit.com##[slot="comment"] p > a.border-dotted:remove-attr(href)
 !#else
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[slot="comment"] p > a.border-dotted')
 ! * backup for AdGuard w/o trusted filters and Adblock Plus
-www.reddit.com##[slot="comment"] p > a.border-dotted[href^="/answers/"] {pointer-events: none !important}
+www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] {pointer-events: none !important}
 !#endif
 
 ! -- https://www.reddit.com/r/iphone/comments/1mfuplw/comment/nxm9ndw/
 ! Search-liked keywords in comments (new version, logged out)
-www.reddit.com##[view-events="post_detail/view/highlight"] a {border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important}
+www.reddit.com#$#[view-events="post_detail/view/highlight"] a {border: none !important; color: inherit !important; cursor: auto !important; padding: 0 !important}
 www.reddit.com##[view-events="post_detail/view/highlight"] span:has(> [icon-name="search"])
 !#if ext_ublock
 www.reddit.com##[view-events="post_detail/view/highlight"] a:remove-attr(href)
@@ -4789,7 +4789,7 @@ www.sysdig.com###pfCfChatContainer
 ! === Target ===
 ! Ask Target button by search bar
 www.target.com##div[class^="styles_agenticChatWrapper__"]
-www.target.com##.styles_withAgenticEntryPoint__Idg_a {--agentic-entry-width: 0px !important}
+www.target.com#$#.styles_withAgenticEntryPoint__Idg_a {--agentic-entry-width: 0px !important}
 ! Search autocomplete - Ask Target
 www.target.com##button[aria-label="Ask Target"]
 
@@ -4987,7 +4987,7 @@ www.trustpilot.com##[class^="styles_summaryContainer__"]
 ! === TunePocket ===
 ! -- https://www.tunepocket.com/youtube-channel-id-finder/
 www.tunepocket.com###promo_bar
-www.tunepocket.com###pageholder > #tp-main-head {margin-top: -5px !important}
+www.tunepocket.com#$##pageholder > #tp-main-head {margin-top: -5px !important}
 
 ! === TurboTax ===
 ! -- https://turbotax.intuit.com/
@@ -5679,7 +5679,7 @@ www.youtube.com##.you-chat-entrypoint-button
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
 ! * Mobile
 !   Hide with CSS styles to try and avoid buttons getting hidden. See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
-m.youtube.com##.you-chat-entrypoint-button {position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important}
+m.youtube.com#$#.you-chat-entrypoint-button {position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important}
 ! * Ask in overflow menu (...). Occurs on user-uploaded video
 m.youtube.com##yt-list-item-view-model:has([d^="M1 12c6.075 0 11 4.925 11 11 0-6.075"])
 
@@ -5831,7 +5831,7 @@ www.zennioptical.com##.tw-py-4:has([data-testid="ai-example-query"])
 www.zennioptical.com#%#//scriptlet('trusted-set-attr', '.searchInput[placeholder="Search or let AI recommend frames"]', 'placeholder', 'Search glasses')
 ! * Backup for non-trusted filters. The text starts as "Search glasses", but changes after page load.
 !   Ideally we'd find a way to block this without trusted filters.
-www.zennioptical.com##.searchInput[placeholder="Search or let AI recommend frames"]::placeholder {color: transparent !important}
+www.zennioptical.com#$#.searchInput[placeholder="Search or let AI recommend frames"]::placeholder {color: transparent !important}
 
 ! === Zillow ===
 ! Floating chatbot icon
@@ -5851,7 +5851,7 @@ www.zocdoc.com##[data-test="ai-search-hero-quick-links"]
 www.zoom.com##[data-primary="ai"]
 ! AI notetaker banner
 www.zoom.com##.fdn-alert-banner[href^="https://www.zoom.com/en/products/ai-assistant/"]
-www.zoom.com##.hero__content:has(> .fdn-alert-banner[href^="https://www.zoom.com/en/products/ai-assistant/"]) {padding-top: 60px !important}
+www.zoom.com#$#.hero__content:has(> .fdn-alert-banner[href^="https://www.zoom.com/en/products/ai-assistant/"]) {padding-top: 60px !important}
 ! Promo section for AI notetaker
 www.zoom.com##.module-columns:has(.zdcm-my-notes-showcase)
 ! Virtual Agent floating icon for support chatbot
@@ -6217,7 +6217,7 @@ hentai.tv##.btn[href="https://aipenly.com/"]
 ! === Hentai2Read (NSFW) ===
 ! Header - ourdream AI promo
 hentai2read.com##.ourdream-bar
-hentai2read.com##body.ourdream-bar-active {padding-top: 0px !important}
+hentai2read.com#$#body.ourdream-bar-active {padding-top: 0px !important}
 
 ! === HentaiEra (NSFW) ===
 ! Galleries tagged ai generated
