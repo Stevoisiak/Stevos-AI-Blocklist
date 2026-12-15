@@ -1050,6 +1050,7 @@ www.deviantart.com##+js(json-edit, v2:$.currentPageData;$['@@entities'].deviatio
 ! Images loaded when scrolling page, homepage sections, and related images.
 www.deviantart.com##+js(json-edit, v2:$..deviations[?@.isAiGenerated==true])
 !#else
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.deviantart.com##+js(json-prune, @@entities.deviation.{-}.isAiGenerated.[=].true, currentPageData)
 www.deviantart.com##+js(json-prune, $..deviations[?@.isAiGenerated==true])
 !#endif
@@ -2406,7 +2407,7 @@ www.google.*###hplogoo a[href*="&udm=50"]:remove-attr(href)
 ! * Mobile search results page
 www.google.*###mlogo[href*="&udm=50"]:remove-attr(href)
 !#else
-! AdGuard compatible
+! AdGuard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.google.*#%#//scriptlet('remove-attr', 'href', 'a[href*="&udm=50"]:has(#hplogo)')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#hplogoo a[href*="&udm=50"]')
 www.google.*#%#//scriptlet('remove-attr', 'href', '#mlogo[href*="&udm=50"]')
@@ -3573,6 +3574,7 @@ sharepoint.com#?#[data-automation-id="designIdeas"]:upward(1)
 !#if ext_ublock
 support.microsoft.com##+js(json-edit, $.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"])
 !#else
+! * Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 support.microsoft.com##+js(json-prune, $.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"])
 !#endif
 ! * Backup cosmetic filter
@@ -4317,6 +4319,7 @@ docs.redhat.com##.ask-red-hat-button-container
 www.reddit.com##reddit-search-large[expanded-composer-enabled]:remove-attr(expanded-composer-enabled)
 www.reddit.com##reddit-search-small[expanded-composer-enabled]:remove-attr(expanded-composer-enabled)
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-large[expanded-composer-enabled]')
 www.reddit.com#%#//scriptlet('remove-attr', 'expanded-composer-enabled', 'reddit-search-small[expanded-composer-enabled]')
 !#endif
@@ -4366,6 +4369,7 @@ www.reddit.com##[slot="comment"] p > a.border-dotted > span:has(> [icon-name="se
 !#if ext_ublock
 www.reddit.com##[slot="comment"] p > a.border-dotted:remove-attr(href)
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[slot="comment"] p > a.border-dotted')
 ! * backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] {pointer-events: none !important}
@@ -4378,6 +4382,7 @@ www.reddit.com##[view-events="post_detail/view/highlight"] span:has(> [icon-name
 !#if ext_ublock
 www.reddit.com##[view-events="post_detail/view/highlight"] a:remove-attr(href)
 !#else
+! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[view-events="post_detail/view/highlight"] a')
 ! Backup for AdGuard w/o trusted filters and Adblock Plus
 www.reddit.com##[view-events="post_detail/view/highlight"] a[href] {pointer-events: none !important}
@@ -5532,6 +5537,7 @@ www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
 !#if ext_ublock
 www.yahoo.com##+js(json-edit-fetch-response, v2:$.r[?@.m==89], propsToMatch, /sugg/gossip/gossip-us-fastbreak)
 !#else
+! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
 www.yahoo.com##+js(json-prune-fetch-response, $.r[?@.m==89])
 !#endif
 ! Floating chatbot in bottom-left corner
