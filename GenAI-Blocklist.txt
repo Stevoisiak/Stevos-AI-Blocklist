@@ -202,6 +202,33 @@ health.amazon.com##.flex-container.margin-bottom-small > .flex-justify-content-f
 ! "Get started with Health AI" (Logged in)
 health.amazon.com##[data-hcr-token-id="{{health.ai.widget.upsell.banner}}"]
 
+! === Amazon Web Services (AWS) ===
+! -- https://aws.amazon.com/
+! Disable floating chatbot
+||chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev/*/chatbot.js$script,domain=aws.amazon.com
+
+! -- https://docs.aws.amazon.com/
+! "Docs AI" button when search bar is focused
+docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
+! Remove purple glow from search bar
+docs.aws.amazon.com#$#div:has(> [data-testid="agentic-search-trigger"]) {background: #bbb !important}
+! Remove sparkle from search icon
+!#if !env_safari
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] {d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important}
+docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] .awsui-icon-sparkle {d: path("") !important}
+!#else
+docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.stroke-linejoin-round', 'd', 'm11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z')
+docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.awsui-icon-sparkle', 'd', '')
+!#endif
+
+! -- https://docs.aws.amazon.com/search/doc-search.html?searchQuery=test
+! "Docs AI" tab on search results page
+docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
+
+! -- https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+! "Agent Setup" button
+docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
+
 ! === American Banker ===
 ! Re-activate simplified search
 www.americanbanker.com#$#.arizent-header-search-toggle {display: inline-flex !important}
@@ -327,29 +354,6 @@ www.autonocion.com###an-box-btn
 ! -- https://www.autozone.com/p/duralast-platinum-battery-h7-agm/319458
 ! Review summary
 www.autozone.com###custom-reviews-container [data-testid="st-view"]:has(> [data-testid="st-view"] > [src="/images/reviews/ai.svg"])
-
-! === AWS Documentation ===
-! -- https://docs.aws.amazon.com/
-! "Docs AI" button when search bar is focused
-docs.aws.amazon.com##button[aria-label="Search with Docs AI"]
-! Remove purple glow from search bar
-docs.aws.amazon.com#$#div:has(> [data-testid="agentic-search-trigger"]) {background: #bbb !important}
-! Remove sparkle from search icon
-!#if !env_safari
-docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] [d^="m11 11.005 4 4M11.9 8a5.002 5.002"] {d: path("m11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z") !important}
-docs.aws.amazon.com#$#[data-testid="agentic-search-trigger"] .awsui-icon-sparkle {d: path("") !important}
-!#else
-docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.stroke-linejoin-round', 'd', 'm11 11 4 4M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10Z')
-docs.aws.amazon.com#%#//scriptlet('trusted-set-attr', '[data-testid="agentic-search-trigger"] path.awsui-icon-sparkle', 'd', '')
-!#endif
-
-! -- https://docs.aws.amazon.com/search/doc-search.html?searchQuery=test
-! "Docs AI" tab on search results page
-docs.aws.amazon.com##[class^="awsui_tabs-tab_14rmt_"]:has([data-testid="ai"])
-
-! -- https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
-! "Agent Setup" button
-docs.aws.amazon.com##[data-testid="agent-toolkit-setup-button"]
 
 ! === B&Q ===
 ! https://www.diy.com/
