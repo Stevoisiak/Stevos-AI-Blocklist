@@ -112,6 +112,8 @@
 ||perchance.org/ai-chat^$document
 ||perchance.org/ai-text-to-image-generator^$document
 ||search.brave.com/ask^$document
+||search.yahoo.com/?mode=ai^$document
+||search.yahoo.com/scout/chat^$document
 ||shutterstock.com/ai-image-generator^$document
 ||stackoverflow.com/ai-assist^$document
 ||youtube.com/results*&page=ai_search^$document
