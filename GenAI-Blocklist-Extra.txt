@@ -1011,6 +1011,13 @@ www.udemy.com###header-browse-nav-learn_ai-3
 ! AI Sparkle in left sidebar
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.i-sensa
 
+! === Vanta ===
+! Block Vanta Agent scripts 
+! * Cause page to error if an Ask Agent button is pressed. Other scripts can break the page on load.
+||assets.vanta.com/static/agent-nav-search-bar-*.js$script,domain=app.vanta.com
+||assets.vanta.com/static/useOpenAgentConversation-*.js$script,domain=app.vanta.com
+||assets.vanta.com/static/use-conversation-history-*.js$script,domain=app.vanta.com
+
 ! === Visual Studio Code ===
 ! Header - Resources - MCP
 code.visualstudio.com###nav-mcp

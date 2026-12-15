@@ -5174,9 +5174,9 @@ androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers
 
 ! === Vanta ===
 ! -- https://app.vanta.com/c/vantasandbox/
-! Vanta agent in header
-app.vanta.com##[data-testid="global-vanta-ai-button"]
-! Vanta agent in sidebar
+! Sitcky header - Vanta agent (Search bar & ask button)
+app.vanta.com##.va\:flex-row:has(> [data-testid="global-vanta-ai-button"])
+! Left sidebar - Vanta agent
 app.vanta.com###vanta-agent
 
 ! === Veed ===
