@@ -1995,8 +1995,6 @@ mail.google.com##.jKzJCd
 mail.google.com##.eLNZDd[command="sdt"]:remove()
 
 ! -- Reading an email
-! "Summarize this email"/"AI Overview"
-mail.google.com##.eJPjde
 ! Suggested reply
 mail.google.com##.mVCoBd
 ! "Add to Calendar" button
