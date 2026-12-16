@@ -5805,11 +5805,14 @@ m.youtube.com##+js(json-edit, $..carouselItems[?@.carouselItemViewModel.teaserTy
 ! Chat summary
 www.youtube.com##yt-live-chat-banner-manager:has(yt-live-chat-banner-chat-summary-renderer)
 
-! -- Search results
-! Video summary infocard (https://www.youtube.com/results?search_query=New+Frame+Plus+The+best+game+animation+of+2020)
-www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
+! -- https://www.youtube.com/results?search_query=windows+11+on+skylake (Search results)
+! Ask Youtube response when searching 
+||www.youtube.com/youtubei/v1/streaming_search^$domain=www.youtube.com
+www.youtube.com##yt-ai-search-result-section-renderer
 ! "Ask YouTube" in video types at top of search results
 www.youtube.com##[chip-style="STYLE_AI_MODE_CHIP"]
+! Video summary infocard (https://www.youtube.com/results?search_query=New+Frame+Plus+The+best+game+animation+of+2020)
+www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
 
 ! === YouTube Blog ===
 ! -- https://blog.youtube/search/?query=What+specific+tools+does+YouTube+offer+creators%3F
