@@ -1997,6 +1997,9 @@ mail.google.com##.jKzJCd
 mail.google.com##.eLNZDd[command="sdt"]:remove()
 
 ! -- Reading an email
+! "Summarize this email"
+! * Only appears on some messages
+mail.google.com##.eJPjde[data-id$=":kopisummary"]
 ! Suggested reply
 mail.google.com##.mVCoBd
 ! "Add to Calendar" button
