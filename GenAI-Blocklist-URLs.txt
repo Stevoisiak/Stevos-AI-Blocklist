@@ -50,6 +50,7 @@
 ||ipic.ai^$document
 ||kimi.ai^$document
 ||kimi.com^$document
+||kling.ai^$document
 ||kuku.baidu.com^$document
 ||labs.google^$document
 ||leonardo.ai^$document
