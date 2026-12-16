@@ -1,0 +1,124 @@
+[
+	{
+		desc = '''
+! -- https://www.reddit.com/?feed=home
+! Recommended posts from AI subreddits'''
+		parts = [
+			{ txt = 'www.reddit.com#?#shreddit-feed:not([reload-url$="?feed=following"]) shreddit-post[recommendation-source]:matches-attr(subreddit-name="/^('},
+			{ subreddits = '|' },
+			{ txt = ')$/")' }
+		],
+		file = 'regular.txt'
+	},
+	{
+		desc = '''
+! -- https://www.reddit.com/r/NoStupidQuestions/comments/1xy9u5u/how_can_people_tell_when_a_site_is_made_with_ai/
+! Related posts from AI subreddits (mobile)
+! * Don't apply if already on an AI subreddit'''
+		parts = [
+			{ txt = 'www.reddit.com###canonical-url-updater:not(:matches-attr(value="/\/r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')\//")):upward(1) a:has(> .i18n-list-item-post-content):matches-attr(href="/^\/r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')\//"):upward(reddit-pdp-right-rail-post)' }
+		],
+		file = 'regular.txt'
+	},
+	{
+		desc = '''
+! Suggestions to repost to AI subreddit (If post was by current user)
+! * TODO: Avoid matching partial subreddit names by matching end of URL or forwards slash (/)'''
+		parts = [
+			{ txt = 'www.reddit.com#?#[data-testid="post-recovery-suggested-communities"] a:matches-attr(href="/^\/r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')/")' }
+		],
+		file = 'regular.txt'
+	},
+	{
+		desc = '''
+! -- https://www.reddit.com/
+! Right sidebar - Recent posts from AI subreddits'''
+		parts = [
+			{ txt = 'www.reddit.com#?#[slot="posts"] > div.mx-md:has(faceplate-hovercard[data-id="community-hover-card"]:matches-attr(aria-label="/^r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')$/"))' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! -- https://www.reddit.com/search/?q=ai (Search results)
+! Media & Posts from AI subreddits
+! * Main tracking container > Media/Post/Post with preview, > ... > subreddit name'''
+		parts = [
+			{ txt = 'www.reddit.com#?#search-telemetry-tracker:has(> :is([data-id="search-media-post-unit"], [data-testid="search-post-with-content-preview"], [data-testid="search-post-unit"]) faceplate-hovercard:matches-attr(aria-label="/^r/(' },
+			{ subreddits = '|' },
+			{ txt = ')$/"))' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! Communities (AI subreddits)'''
+		parts = [
+			{ txt = 'www.reddit.com#?#search-telemetry-tracker:has(> div[data-testid="search-community"] > search-telemetry-tracker > a:matches-attr(href="/^\/r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')\/$/"))' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! -- https://old.reddit.com/
+! Top navbar > My Subreddits - AI Subreddits'''
+		parts = [
+			{ txt = 'old.reddit.com#?##header > #sr-header-area > .width-clip > .sr-list > .sr-bar > li:has-text("/^(' },
+			{ subreddits = '|' },
+			{ txt = ')$/")' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! Posts from AI Subreddit'''
+		parts = [
+			{ txt = 'old.reddit.com#?#.content[role="main"] > #siteTable > .thing:matches-attr(data-subreddit="/^(' },
+			{ subreddits = '|' },
+			{ txt = ')$/")' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! -- https://old.reddit.com/search?q=ai+art (Search results)
+! AI Subreddits''',
+		parts = [
+			{ txt = 'old.reddit.com#?#.search-result-listing > .search-result-group > .contents > .search-result:has(> .search-result-meta > .search-subscribe-button:matches-attr(data-sr_name="/^(' },
+			{ subreddits = '|' },
+			{ txt = ')$/"))' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! Posts from AI Subreddits'''
+		parts = [
+			{ txt = 'old.reddit.com#?#.search-result-listing > .search-result-group > .contents > .search-result:has(> div > .search-result-meta > span:not([class]) > a.search-subreddit-link:has-text("/^r\/(' },
+			{ subreddits = '|' },
+			{ txt = ')$/"))' }
+		],
+		file = 'extra.txt'
+	},
+	{
+		desc = '''
+! -- Search subreddits (https://old.reddit.com/subreddits/search?q=aiart)
+! AI Subreddits'''
+		parts = [
+			{ txt = 'old.reddit.com#?#body.subreddits-page > .content > #siteTable > .thing.subreddit:has(> div.midcol > .subscribe-button:matches-attr(data-sr_name="/^(' },
+			{ subreddits = '|' },
+			{ txt = ')$/"))' }
+		],
+		file = 'extra.txt'
+	}
+]
