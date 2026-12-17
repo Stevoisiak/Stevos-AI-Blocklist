@@ -2074,8 +2074,10 @@ ads.google.com##.advisor-summary-card
 ! === Google Analytics ===
 ! Header > "Ask Analytics Advisor" button
 analytics.google.com##gmp-chat-entry-point
-! Top Search Bar - Search autocomplete suggestions - "Ask Analytics Advisor"
+! Search Bar - Search autocomplete suggestions - "Ask Analytics Advisor"
 analytics.google.com##gmp-suggestion-dropdown > div:has(#ask-chatbotundefined)
+! Search Bar - Ask Advisor button
+analytics.google.com##.gmp-assistant-search > .action-button
 ! Insights button in report header
 analytics.google.com##ga-toolbar-icon-button-component.ga-intelligence-button
 ! Ask Advisor magnifying glass icon when hovering over card/panel
