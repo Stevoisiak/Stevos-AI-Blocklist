@@ -542,6 +542,11 @@ www.google.*##.gTxCBd:has(> [href^="https://labs.google.com/search?"])
 !#if ext_ublock
 ||www.google.com/search?$uritransform=/(^(?!.*&tbs=).*$)/$1&tbs=1/
 !#endif
+! Change AI mode searches into normal searches
+!#if ext_ublock
+! * Doesn't work in AdGuard, see https://github.com/AdguardTeam/AdguardBrowserExtension/issues/3700
+||www.google.*/search^$removeparam=/udm=50/
+!#endif
 
 ! -- https://www.google.com/search?q=test
 ! Google Labs icon in header (mobile)
@@ -550,6 +555,8 @@ www.google.*##.pXDBqb:has(> [href^="https://labs.google.com/search?"])
 www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][data-url$="iga-footer-acq-button-srp"])
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
+
+! -- 
 
 ! -- https://www.google.com/search/howsearchworks/
 ! Featured Topics - Generative AI in Search
