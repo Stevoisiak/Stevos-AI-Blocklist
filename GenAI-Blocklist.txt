@@ -2217,10 +2217,6 @@ docs.google.com###feedback-sentiment-plus-classification-building-block, #expens
 docs.google.com#?#.appsElementsCalloutTitle:has-text(Listen to document summary):upward(.appsElementsCowCalloutContainer)
 
 ! -- https://docs.google.com/presentation/ (Google Slides)
-! Right sidebar - Slide button
-docs.google.com###content-library-rail-slide-generation-element
-! Floating "refine" button when selecting a text box
-docs.google.com##.appsSketchyPluginsFloatingToolbarFloatingToolbarComponentGenerativeAiButton
 ! Menubar - "Insert" items
 docs.google.com##.goog-menuitem:has([aria-label^="Help me visualize"])
 docs.google.com##.goog-menuitem:has([aria-label^="Help me visualize"]) + .goog-menuseparator
@@ -2228,6 +2224,12 @@ docs.google.com##.goog-menuitem:has([aria-label^="Help me visualize"]) + .goog-m
 docs.google.com##.goog-menuitem:has([aria-label^="Create a slide"])
 docs.google.com##.goog-menuitem:has([aria-label^="Beautify this slide"])
 docs.google.com##.goog-menuitem:has([aria-label^="Beautify this slide"]) + .goog-menuseparator
+! Right sidebar - Slide
+docs.google.com##.appsSketchyContentLibraryRailWizEntry:has(#content-library-rail-slide-generation-element)
+! Popover - "Create stunning presentations in minutes" Gemini promo 
+docs.google.com##.appsElementsCalloutAnchorPaddingContainer:has(video[src="https://www.gstatic.com/apps/upsell/slides_deck_generation_animated_1600px.mp4"])
+! Floating "refine" button when selecting a text box
+docs.google.com##.appsSketchyPluginsFloatingToolbarFloatingToolbarComponentGenerativeAiButton
 ! "Create slide image" icon on top ribbon bar
 docs.google.com###openSidekickForSlideGenerationButton
 ! "Beautify this slide" notice below slide
@@ -2243,8 +2245,15 @@ docs.google.com##li:has(> .appsDocsGettingStartedEntryPointSelectionViewButton:i
 docs.google.com###getting-started-recommendation-banner-container[data-recommendation*="VIDS_GEN_AI_G1_PERSISTENT_UPSELL"]:remove()
 
 ! - Editing a blank video
-! Right sidebar > "Generate", "Avatar", "Voiceover", & "Veo" buttons
-docs.google.com###content-library-rail-image-synthesis-element, #content-library-rail-avatars-element, #content-library-rail-voiceovers-element, #content-library-rail-video-generation-element
+! Right sidebar icons
+! * AI Video
+docs.google.com##.appsSketchyContentLibraryRailWizEntry:has(#content-library-rail-video-generation-element)
+! * Avatar
+docs.google.com##.appsSketchyContentLibraryRailWizEntry:has(#content-library-rail-avatars-element)
+! * Voiceover
+docs.google.com##.appsSketchyContentLibraryRailWizEntry:has(#content-library-rail-voiceovers-element)
+! * Image
+docs.google.com##.appsSketchyContentLibraryRailWizEntry:has(#content-library-rail-image-synthesis-element)
 ! Bottom timeline - Generate audio button
 ! * Appears when selecting an audio track on the timeline
 docs.google.com##div.goog-toolbar-button.appsFlixPluginsTimelineAudioItemToolbarButton[data-tooltip="Generate a voiceover"]

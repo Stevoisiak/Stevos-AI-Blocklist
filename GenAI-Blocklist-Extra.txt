@@ -477,12 +477,6 @@ developer.chrome.com##tab:has(> [track-name="for agents"])
 ! Break Gemini chatbot
 ||appsgenaiserver-pa.clients6.google.com/v1/genai/$xhr,domain=docs.google.com
 
-! -- https://docs.google.com/presentation/ (Slides)
-! "Convert to video" in "File" menubar and right sidebar 
-! * Can be used without AI, but heavily encourages using AI tools
-docs.google.com##.goog-menuitem:has([aria-label^="Convert to video"])
-docs.google.com###content-library-rail-convert-to-video-element
-
 ! === Google Drive ===
 ! -- https://drive.google.com/drive/my-drive
 ! "Type" filter > Gemini files
