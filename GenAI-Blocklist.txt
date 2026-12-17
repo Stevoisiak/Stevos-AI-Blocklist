@@ -2160,8 +2160,12 @@ docs.google.com##.apps-menuitem:has([aria-label="Audio buttons f5"],[aria-label=
 docs.google.com##.apps-menuitem:has([aria-label="Audio f6"], [aria-label="Audio New f6"])
 ! Menubar - "Tools" > "Gemini"
 docs.google.com##.apps-menuitem:has(.goog-menuitem-label[aria-label="Gemini 2"])
+! Menubar - File > Transform menu
+docs.google.com##.apps-menuitem:has(.docsChromeConvertToEditorFileMenuIcon)
 ! Toolbar - "Listen to this tab" icon in header toolbar
 docs.google.com###textToSpeechToolbarButton
+! Toolbar - Transform button
+docs.google.com###docs-transform-toolbar-menu-button
 ! "Write with Gemini" footer popup
 docs.google.com##.WithHideTransition.kixWizBarkickWrapper
 docs.google.com##.appsElementsCalloutIsPrimary.appsElementsCalloutAnchorPaddingContainer
