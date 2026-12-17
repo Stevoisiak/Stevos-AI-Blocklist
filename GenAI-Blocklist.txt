@@ -4934,6 +4934,12 @@ www.nytimes.com##[data-testid="answer-block"]:not(:has([data-icon="spinner"]))
 ||app.thestorygraph.com/personalized-preview.turbo_stream$xhr,domain=app.thestorygraph.com
 app.thestorygraph.com##.storygraph-preview-pane
 
+! === The Verge ===
+! -- https://www.theverge.com/entertainment/1057402/avengers-doomsday-review
+! "Listen to article" widget [TTS]
+! * Use "important" to override Easylist cookie notice exception
+||trinitymedia.ai/player/$script,domain=www.theverge.com,important
+
 ! === ThermoFisher ===
 ! -- https://www.thermofisher.com/antibody/product/SETDB1-Antibody-clone-5H6A12-Monoclonal/MA5-15722
 ! AI assistant bot for ThermoFisher store
