@@ -556,9 +556,12 @@ www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][d
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
 
-! (Experimental) Unhide google logo with fixed spacing (See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/364)
+! (Experimental) Unhide Google logo & resize search bar.
+! See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/364
+! Based on https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi and https://github.com/uBlockOrigin/uBlock-issues/discussions/4269#discussioncomment-20493849
+! TODO: Top-right icons are pushed off page at certain page sizes
 www.google.*##body:has(> [data-below-delight]) .logo:style( display: inline !important; visibility: visible !important; )
-www.google.*##body:has(> [data-below-delight]):not(:has([name="biw"]:is([value="492"], [value="493"], [value="494"], [value="495"], [value="496"], [value="497"], [value="498"], [value="499"], [value="500"], [value="501"], [value="502"], [value="503"], [value="504"], [value="505"], [value="506"], [value="507"], [value="508"], [value="509"], [value="510"], [value="511"], [value="512"], [value="513"], [value="514"]))) div#searchform:style( padding-left: 136px !important; width: calc(100% - 136px) !important; )
+www.google.*##body:has(> [data-below-delight]) div#searchform:matches-media((min-width: 515px)):style(padding-left: 136px !important; width: calc(100% - 136px) !important;)
 
 ! -- https://www.google.com/search/howsearchworks/
 ! Featured Topics - Generative AI in Search
