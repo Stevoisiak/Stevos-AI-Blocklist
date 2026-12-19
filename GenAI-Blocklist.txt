@@ -5896,6 +5896,8 @@ studio.youtube.com###comment-smart-replies
 ! "Brainstorm video ideas" in action menu (⋮)
 studio.youtube.com##[test-id="VIDEO_BRAINSTORM_IDEA"]
 ! "Get Suggestions" button for thumbnail
+! * `:has()` filter used to remove empty space
+studio.youtube.com##.ytcpVideoThumbnailEditorActionButtons:has(> #ask-studio-button:only-child)
 studio.youtube.com###ask-studio-button
 ! * Possibly no longer used
 studio.youtube.com##.ytcpVideoThumbnailEditorAskStudioContainer
