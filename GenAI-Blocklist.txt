@@ -3104,6 +3104,16 @@ www.kathimerini.gr###gas-summary-root
 ! Review summary
 www.kiehls.com##.swat-review-summary-container-border
 
+! === Kleinanzeigen.de ===
+! -- https://themen.kleinanzeigen.de/rechtliche-hinweise-zu-kleinanzeigen-ki/
+! LLM chat when viewing a small ad (requires login)
+www.kleinanzeigen.de###ai-mode-vip-module
+www.kleinanzeigen.de###ai-mode-chat-root
+www.kleinanzeigen.de##.ai-mode-launcher__fab
+www.kleinanzeigen.de##.ai-mode-launcher__teaser
+! LLM assistant for creating a small ad (requires login)
+www.kleinanzeigen.de##span > div > div > svg[data-title="aiSparkleOutline"]:upward(3)
+
 ! === Kmart Australia ===
 ! Joy AI chat
 ||agenticapplications.googleapis.com$xhr,domain=www.kmart.com.au
