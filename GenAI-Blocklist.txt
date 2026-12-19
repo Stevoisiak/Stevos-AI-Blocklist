@@ -4853,6 +4853,11 @@ www.techbloat.com##.dyn-jilx6y-modal-offer-item:has([data-ym-p3-product="chipps"
 ! In-article promos
 www.techbloat.com##[data-ym-p3-product="chipps"]
 
+! === Techmaniacs (Greek) ===
+! -- https://techmaniacs.gr/i-google-molis-efere-tin-epanastasi-ston-tropo-poy-milame-me-tin-ai/
+! Article summary
+techmaniacs.gr##section[aria-labelledby="techmaniacs-summary-heading"]
+
 ! === Tecnoblog ===
 ! -- https://tecnoblog.net/noticias/youtube-aperta-o-cerco-contra-videos-ruins-feitos-com-ia/
 ! Ask Tecnochat at bottom of article
