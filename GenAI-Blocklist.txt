@@ -372,8 +372,17 @@ www.diy.com##[data-testid="hello-bq"]
 
 ! === Back Market ===
 ! -- https://www.backmarket.com/en-us
+! Header - AI Shopping marquee banner text
+www.backmarket.com##[data-test="marquee-boundary"] [href="/en-us#assistant_open"]
+! Search bar (focused) - Ask Me
+www.backmarket.com##[data-test="search-with-ai"]
 ! Floating "Ask me" chatbot button
 www.backmarket.com##[data-test="shopping-assistant-fab"]
+
+! -- https://www.backmarket.com/en-us/search?q=test
+! "Picked just for you" AI response
+||www.backmarket.com/api/shopping-agent/v1/chats$xhr,domain=www.backmarket.com
+www.backmarket.com##[data-test="product-results-refinement"] > div.mb-12.justify-between.lg\:mb-0.lg\:flex
 
 ! === Baidu ===
 ! -- https://www.baidu.com/
