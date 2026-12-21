@@ -3199,6 +3199,8 @@ www.lesnumeriques.com##[data-lemrock-component]
 
 ! === Levels.fyi ===
 ! -- https://www.levels.fyi/
+! Add data to your AI widget
+www.levels.fyi##html:not([data-nego-hero]) .MuiBox-root:has(> [data-agent-prompt="true"])
 ! Footer - Request an AI summary
 www.levels.fyi##div[class*="_aiSummarySection"]
 
