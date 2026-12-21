@@ -4165,14 +4165,14 @@ www.priceline.com##[data-testid="poptip"]
 
 ! === PriceSpy ===
 ! Several AI links (header button, explore search results, etc)
-hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##a[href^="/open-in-assistant/ask"]
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##a[href^="/open-in-assistant"]
 ! Floating AI button
 hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-test="StickyAssistantButton"]
 
 ! -- https://www.prisjakt.nu/
 ! Search mode switcher
-hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"])
-hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu#$#[data-sentry-component="HeroModeTabs"]:has(button[aria-pressed="false"] [data-sentry-component="AssistantIcon"]) + div:has(> [role="search"]) {border-radius: 32px !important}
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu##[data-test="StartPageHeroSearch"] .bg-surface-card:has([aria-pressed="false"] [fill="var(--color-assistant-stroke-blue)"])
+hintaopas.fi,prisjagt.dk,prisjakt.no,prisjakt.nu#$#[data-test="StartPageHeroSearch"] .bg-surface-card:has([aria-pressed="false"] [fill="var(--color-assistant-stroke-blue)"]) + div:has(> [role="search"]) {border-radius: 32px !important}
 ! Promo card for AI Assistant
 hintaopas.fi##[data-sentry-component="CampaignCard"]:has(> [href="https://hintaopas.fi/teema/shoppingavustaja"])
 prisjagt.dk,prisjakt.nu,prisjakt.no##[data-sentry-component="CampaignCard"]:has(> [href$="/tema/shoppingassistent"])
