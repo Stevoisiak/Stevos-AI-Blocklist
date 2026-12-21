@@ -4653,6 +4653,10 @@ smallseotools.com##.icon_sty[href="https://smallseotools.com/text-summarizer/"]
 smallseotools.com##.icon_sty[href="https://smallseotools.com/ai-writer/"]
 smallseotools.com##.icon_sty[href="https://smallseotools.com/ai-humanizer/"]
 
+! === Snipp ===
+! Floating chat widget
+||widget.younet.ai/index.js$script,domain=www.snipp.com
+
 ! === Softonic ===
 ! Header category
 softonic.com##.js-menu-featured-item[data-track-section-id="ai"]
