@@ -3197,6 +3197,11 @@ psref.lenovo.com##.ai-icon-container
 ! Floating chat icon
 www.lesnumeriques.com##[data-lemrock-component]
 
+! === Levels.fyi ===
+! -- https://www.levels.fyi/
+! Footer - Request an AI summary
+www.levels.fyi##div[class*="_aiSummarySection"]
+
 ! === LG ===
 ! LG AI in header
 www.lg.com##.MuiLink-root[href="https://www.lg.com/us/affectionate-intelligence-ai"]
