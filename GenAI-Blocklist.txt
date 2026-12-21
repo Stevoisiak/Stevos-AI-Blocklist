@@ -3104,7 +3104,7 @@ www.kathimerini.gr###gas-summary-root
 ! Review summary
 www.kiehls.com##.swat-review-summary-container-border
 
-! === Kleinanzeigen.de ===
+! === Kleinanzeigen.de (German) ===
 ! -- https://themen.kleinanzeigen.de/rechtliche-hinweise-zu-kleinanzeigen-ki/
 ! LLM chat when viewing a small ad (requires login)
 www.kleinanzeigen.de###ai-mode-vip-module
