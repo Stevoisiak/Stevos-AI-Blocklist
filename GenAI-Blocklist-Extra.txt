@@ -360,6 +360,8 @@ github.com###automation > .lp-SectionTemplate > .lp-SectionBlock > .lp-SectionBl
 github.blog##li:has(> [href="https://github.blog/ai-and-ml/"])
 
 ! === GitHub Dev ===
+! Shortcut tip for "Open Chat" when no file is open
+github.dev##.action-item:has(.codicon-watermark-chat)
 ! Copilot icon on status bar (Regardless of whether Copilot is enabled or not)
 github.dev###chat\.statusBarEntry
 ! Part of user authentication for Copilot. Affects login status shown via Copilot icon in bottom status bar.
