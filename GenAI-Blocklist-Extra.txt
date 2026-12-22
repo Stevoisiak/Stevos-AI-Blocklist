@@ -1084,6 +1084,7 @@ finance.yahoo.com##.featured-nav > li:has(> [href="https://finance.yahoo.com/tec
 www.youtube.com##ytd-rich-section-renderer:has([is-mini-game-card-shelf])
 m.youtube.com##ytm-rich-section-renderer:has(mini-game-card-view-model)
 ! * Playables (related videos sidebar)
+www.youtube.com##ytd-horizontal-card-list-renderer:has(ytd-mini-game-card-view-model)
 m.youtube.com##.horizontal-card-list-container:has(.ytMiniGameCardViewModelHost)
 
 ! -- https://www.youtube.com/
