@@ -2434,7 +2434,7 @@ www.google.*##[data-below-delight]
 ! * Free up space used by sidebar
 www.google.*##.I4P0zd:remove-class(I4P0zd)
 ! * Unhide Google logo (Source: https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi)
-www.google.*##body:has(> [data-below-delight]) .logo:style( display: inline !important; )
+www.google.*#$#body:has(> [data-below-delight]) .logo {display: inline !important; visibility: visible !important}
 
 ! Header - Top left "AI mode history" button
 ! * Homepage
