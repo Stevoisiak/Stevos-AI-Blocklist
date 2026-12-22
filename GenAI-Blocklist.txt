@@ -25,7 +25,7 @@
 ||widget.molin.ai/shop-ai.js$script,domain=benu.hu|euronics.hu|www.decathlon.hu
 ! "Listen to article" widget [TTS]
 ! * Use "important" to override Easylist cookie notice exception on theverge.com
-||trinitymedia.ai/player/$script,domain=variety.com|www.theverge.com,important
+||trinitymedia.ai/player/$script,domain=hollywoodreporter.com|theverge.com|variety.com,important
 
 ! === 1Password ===
 ! -- https://1password.com/
