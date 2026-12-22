@@ -2496,7 +2496,7 @@ www.google.*##[role="button"][data-azi][jsname="aG66rb"]
 
 ! Promo text below search bar mentioning AI
 www.google.*##promo-middle-slot:has(#promo_image19060334)
-www.google.*#?#promo-middle-slot:has-text(/\b(AI|Gemini)\b/)
+www.google.*#?#promo-middle-slot:has-text(/\b(AI|Flow Music|Gemini)\b/)
 
 ! AI mode promo boxes
 www.google.*##[jscontroller="DyTeib"]
