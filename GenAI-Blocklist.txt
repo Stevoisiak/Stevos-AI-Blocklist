@@ -5871,6 +5871,10 @@ www.youtube.com###panels:not(:has([target-id="engagement-panel-macro-markers-des
 m.youtube.com##+js(json-edit, $..carouselTitles[?@.carouselTitleViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"])
 m.youtube.com##+js(json-edit, $..carouselItems[?@.carouselItemViewModel.teaserType=="WATCH_UI_TEASER_TYPE_CONVERSATIONAL_BOT"])
 
+! -- https://www.youtube.com/shorts/7nUY7lYyJVE (Short)
+! Ask button overlaying short video
+www.youtube.com##.ytdShortsPlayerControlsTrailingButton:has(.ytSpecButtonShapeNextSizeM[aria-label="Ask"])
+
 ! -- Livestream
 ! Chat summary
 www.youtube.com##yt-live-chat-banner-manager:has(yt-live-chat-banner-chat-summary-renderer)
