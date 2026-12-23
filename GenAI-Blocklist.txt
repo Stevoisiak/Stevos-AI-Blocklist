@@ -2425,11 +2425,9 @@ one.google.com##.aTVMOe.RLyrIe.KGSMie
 ! -- https://www.google.com/ (Homepage)
 ! AI Mode sidebar
 ! https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/332
-! - Homepage
+! * Hide sidebar
 www.google.*#$#.O1wTmf {display: none !important; transition: none !important}
 www.google.*#$#html:has(.O1wTmf) .plsC5e {margin-left: 0px !important; transition: none !important}
-! - Search results page
-! * Hide sidebar 
 www.google.*##[data-below-delight]
 ! * Free up space used by sidebar
 www.google.*##.I4P0zd:remove-class(I4P0zd)
