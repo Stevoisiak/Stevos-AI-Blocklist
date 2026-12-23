@@ -5786,6 +5786,7 @@ www.youtube.com##yt-button-view-model:has(> .you-chat-entrypoint-button)
 !   See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/335
 m.youtube.com,www.youtube.com#$#.you-chat-entrypoint-button {position: absolute; left: -100px !important; pointer-events: none !important; opacity: 0 !important}
 ! * Overflow ... menu if window size is too small
+www.youtube.com##ytd-menu-service-item-renderer:has([d^="M12 2a1 1 0 00-1 1 8 8 0 01-8 8 1 1 0"])
 www.youtube.com##ytd-menu-service-item-renderer:has([d^="M480-80q0-83-31.5-156T363-363q-54-54"])
 ! * Ask in overflow menu (...). Occurs on user-uploaded video
 m.youtube.com##yt-list-item-view-model:has([d^="M1 12c6.075 0 11 4.925 11 11 0-6.075"])
