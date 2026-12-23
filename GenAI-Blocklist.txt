@@ -4274,6 +4274,10 @@ www.qwant.com##+js(set-cookie, llm, 0)
 ! -- https://www.qwant.com/
 ! Promo box for Flash Answers
 www.qwant.com##._1xQVj.cqvg5:has(> .B6E61)
+! Side button to switch between ‘Search’ mode and ‘AI Chat’ mode
+www.qwant.com##._5n7dl._6wOas.-w5ei.fJzPn.io925
+! Button to switch to ‘AI Chat’ mode
+www.qwant.com##.-kUCN.iT4aK._-8E-P._331px.-w5ei._4e4Ng.ClickUI._-2MCu
 
 ! -- https://www.qwant.com/?q=test&t=web
 ! Flash Answer in search options
