@@ -2435,6 +2435,9 @@ www.google.*##[data-below-delight]
 www.google.*##.I4P0zd:remove-class(I4P0zd)
 ! * Unhide Google logo (Source: https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi)
 www.google.*#$#body:has(> [data-below-delight]) .logo {display: inline !important; visibility: visible !important}
+! * Reposition logo based on window size
+www.google.*##body:has(> [data-below-delight]) div#searchform:matches-media((min-width: 515px) and (max-width: 698.99px)):style(padding-left: 136px !important; width: calc(100% - 136px) !important)
+www.google.*##body:has(> [data-below-delight]) .A8SBwf:matches-media((min-width: 699px) and (max-width: 1460px)):style(margin-left: 136px !important; width: calc(100% - 136px) !important)
 
 ! Header - Top left "AI mode history" button
 ! * Homepage

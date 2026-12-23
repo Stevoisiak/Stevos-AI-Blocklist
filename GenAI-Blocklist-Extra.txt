@@ -552,12 +552,6 @@ www.google.com##.fbar.ouy7Mc.diAzE:has(> [data-url^="https://iga.google.com/"][d
 ! (Experimental) Blank space where AI overview was
 www.google.*##[role="main"] > .SLPe5b.M8OgIe:has([data-attnms])
 
-! (Experimental) Unhide Google logo & resize search bar.
-! See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/364
-! Based on https://www.reddit.com/r/uBlockOrigin/s/FnCjKthpyi and https://github.com/uBlockOrigin/uBlock-issues/discussions/4269#discussioncomment-20493849
-! TODO: Top-right icons are pushed off page at certain page sizes
-www.google.*##body:has(> [data-below-delight]) div#searchform:matches-media((min-width: 515px)):style(padding-left: 136px !important; width: calc(100% - 136px) !important;)
-
 ! -- https://www.google.com/search/howsearchworks/
 ! Featured Topics - Generative AI in Search
 www.google.com##.glue-card__horizontal-small[href="https://blog.google/products/search/generative-ai-google-search-may-2024/"]
