@@ -114,12 +114,7 @@ If the above instructions didn't work, (possibly due to multiple adblockers bein
 ## Optional extra blocklists
 If you want more thorough AI blocking, there are two additional optional blocklists you can install: [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) and [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-URLs.txt).
 
-[`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) has additional filters that are stricter, subjective, or experimental. They are more prone to accidentally blocking non-AI content or **breaking site functionality**. These include:
-* Customer support chatbots that must be used before you can contact human customer support.
-* YouTube: Trusted filter to remove autodubbing when loading a video directly via URL, but causes visible page refresh even on videos without autodubbing.
-* Early versions of filters that require testing
-* AI category in headers on news sites.
-* Network requests to AI bots that cause visible webpage errors when blocked.
+[`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) has additional filters that are stricter, subjective, or experimental. They are more prone to accidentally blocking non-AI content or **breaking site functionality**.
 
 [`GenAI-Blocklist-URLs.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-URLs.txt) contains full page blocks for AI focused sites. For example, it blocks the the Gemini chatbot page even if you visit the URL intentionally.
 
