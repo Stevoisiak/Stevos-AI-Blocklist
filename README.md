@@ -161,8 +161,8 @@ Sometimes. This filter list was created with the primary goal of hiding AI eleme
 ### Where can I find a full list of filtered items?
 Check [`GenAI-Blocklist.txt`](https://github.com/Stevoisiak/Stevos-AI-Blocklist/blob/main/GenAI-Blocklist.txt), [`GenAI-Blocklist-Extra.txt`](https://github.com/Stevoisiak/Stevos-AI-Blocklist/blob/main/GenAI-Blocklist-Extra.txt), and [`GenAI-Blocklist-URLs.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-URLs.txt).
 
-### Why are trusted filters recommended in AdGuard?
-Some filters use [scriptlets](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md) to block AI items. (YouTube autodubbing, DeviantArt & Pixiv image filtering, TikTok videos, setting cookies, etc). These filters will only work if the AI blocklist is marked as trusted.
+### Why are trusted filters required in AdGuard?
+Some filters use [scriptlets](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md) to block AI items. (YouTube autodubbing, DeviantArt & Pixiv image filtering, TikTok videos, setting cookies, etc). These filters will only work in AdGuard if the AI blocklist is marked as trusted.
 
 ### Why do some filters show "*Invalid filter: Filter requires trusted source*" in uBlock Origin?
 Trusted filters are disabled by default in uBlock Origin for security reasons, as they allow directly executing code on webpages.
