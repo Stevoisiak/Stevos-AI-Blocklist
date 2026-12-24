@@ -2399,8 +2399,9 @@ www.google.com##.kfgtbc:has([class="lHmueb"])
 ! Transient modal for Ask Maps
 www.google.com##[role="dialog"][aria-label="Ask anything about anywhere"]
 ! "Ask Maps" button at top by location categories carousel
+www.google.*##.F5lvuc.QWdptd:has(.F5iire)
+! * (No longer used?)
 www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
-www.google.*##.YxsSjf.F5lvuc.QWdptd:has(.F5iire)
 ! "Ask Maps" section below search autocomplete suggestions
 www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
 ! "Ask Maps" button in expandable sidebar
