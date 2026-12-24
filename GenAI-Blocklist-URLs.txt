@@ -85,6 +85,7 @@
 ||visualgpt.io^$document
 
 ! Specific URLs
+||alldatasheet.*/ai^$document
 ||americanbanker.com/answers^$document
 ||bing.com/copilotsearch^$document
 ||bing.com/images/create/ai-image-generator^$document

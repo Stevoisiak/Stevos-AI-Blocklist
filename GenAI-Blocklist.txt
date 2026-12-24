@@ -109,6 +109,18 @@ www.alibaba.com##.accio-wrapper
 www.aliexpress.us##div:has(> [class^="seo-sellpoints--title--"])
 www.aliexpress.us##div:has(> [class^="seo-sellpoints--title--"]) + [class^="split-line--wrap--"]
 
+! === Alldatasheet ===
+! -- https://www.alldatasheet.com/view.jsp?Searchword=74HC
+! Navbar - AI tab on search
+www.alldatasheet.*##.ai-tab:not(.selected-li)
+! * Fix spacing
+www.alldatasheet.*##.ai-tab:first-child:not(.selected-li) + li:style(margin-left: 3% !important)
+www.alldatasheet.*##.ai-tab:first-child:not(.selected-li) + li:matches-media((max-width: 1023px)):style(margin-left: 0 !important)
+
+! -- https://www.alldatasheet.com/datasheet-pdf/pdf/15537/PHILIPS/74HC.html
+! Navbar - Chat AI
+www.alldatasheet.*###nav-chat:not([style*="border-bottom"])
+
 ! === Alpha Coders ===
 ! -- https://alphacoders.com/midjourney-wallpapers
 ! Images with AI tags
