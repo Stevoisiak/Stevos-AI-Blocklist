@@ -144,9 +144,6 @@ No. These filters do not work properly with Opera's built-in adblocker or uBlock
 ### How many websites have filters for AI features?
 Over 500.
 
-### Why are AI Overviews still showing up on Google?
-If you use AdBlock Plus, make sure "Show acceptable ads" is [disabled in your settings](https://help.adblockplus.org/adblock-plus-help-center/block-all-ads).
-
 ### How do I report a bug or an AI element that wasn't blocked?
 Please submit an [issue report](https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues).
 
