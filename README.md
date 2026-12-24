@@ -112,7 +112,7 @@ If the above instructions didn't work, (possibly due to multiple adblockers bein
 4. Press *Add*.
 
 ## Optional extra blocklists
-If you want more thorough AI blocking, there are two additional optional blocklists you can install: [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) and [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-URLs.txt).
+If you want more thorough AI blocking, there are two additional optional blocklists you can install: [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) and [`GenAI-Blocklist-URLs.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-URLs.txt).
 
 [`GenAI-Blocklist-Extra.txt`](https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist-Extra.txt) has additional filters that are stricter, subjective, or experimental. They are more prone to accidentally blocking non-AI content or **breaking site functionality**.
 
