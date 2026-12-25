@@ -4434,7 +4434,7 @@ www.reddit.com##[slot="comment"] p > a.border-dotted:remove-attr(href)
 !#else
 ! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[slot="comment"] p > a.border-dotted')
-! * backup for AdGuard w/o trusted filters and Adblock Plus
+! * backup for AdGuard w/o trusted filters
 www.reddit.com#$#[slot="comment"] p > a.border-dotted[href^="/answers/"] {pointer-events: none !important}
 !#endif
 
@@ -4447,8 +4447,8 @@ www.reddit.com##[view-events="post_detail/view/highlight"] a:remove-attr(href)
 !#else
 ! Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2597 and https://github.com/AdguardTeam/FiltersRegistry/issues/1310
 www.reddit.com#%#//scriptlet('remove-attr', 'href', '[view-events="post_detail/view/highlight"] a')
-! Backup for AdGuard w/o trusted filters and Adblock Plus
-www.reddit.com##[view-events="post_detail/view/highlight"] a[href] {pointer-events: none !important}
+! Backup for AdGuard w/o trusted filters
+www.reddit.com#$#[view-events="post_detail/view/highlight"] a[href] {pointer-events: none !important}
 !#endif
 
 ! -- Advertisements
