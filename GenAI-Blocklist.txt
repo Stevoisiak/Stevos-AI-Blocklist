@@ -75,10 +75,6 @@ www.adobe.com##.section-card.double:has([aria-label="Experiment, imagine, and cr
 www.adobe.com##.tab-default-button-group[aria-label="Generative AI"]
 
 ! -- https://new.express.adobe.com/?locale=en-US
-! AI Assistant toggle in header
-new.express.adobe.com##x-assistant-toggle
-! "Generate with AI" quickstart card (no longer used?)
-new.express.adobe.com##x-get-started-dialog-quickstart-card[type="create-with-ai"]
 ! "Ways to Create" section - "Generative AI"
 ! * There's a small empty space to the side. Getting rid of the parent element fixes it, but it's split by a #shadow-root
 new.express.adobe.com##.nav-tile[aria-label="Generative AI"]
@@ -142,12 +138,6 @@ www.amazon.com##+js(json-edit, $.suggestions[?@.text=="Ask Alexa a question"])
 www.amazon.com##+js(json-edit, $.suggestions[?@.text=="Compare products with Alexa"])
 ! Navbar - "Rufus" button
 www.amazon.*###nav-rufus-disco
-! Navbar - Health AI in navbar (No longer used?)
-www.amazon.*##.nav-li:has([data-csa-c-content-id$="_cs_health_ai"])
-! Navbar - Medical Care - AI elements (No longer used?)
-www.amazon.*##.health-ai-header
-www.amazon.*##.ask-health-ai-section 
-www.amazon.*##.ahi-health-ai-content > .banner-pills-container
 ! Rufus chatbot in sidebar 
 ! * Requires trusted filters in AdGuard
 ! * Source: https://www.reddit.com/r/uBlockOrigin/comments/1pod2g6/comment/nuelobn/
@@ -158,7 +148,8 @@ www.amazon.*##+js(set-session-storage-item, rufus:panel, null)
 ! Alexa chat window
 ! * Prevents issue where window cannot be closed once opened
 www.amazon.*##.nav-search-rufus-container > #nav-flyout-rufus
-! Rufus button that appears when highlighting text (No longer used?)
+! Rufus button that appears when highlighting text
+! * Also blocked by rufus network filter
 www.amazon.*###rufus-ask-rufus-tooltip
 ! "Ask Alexa" question suggestions below product image carousel
 www.amazon.*###nile-inline_feature_div
@@ -170,9 +161,6 @@ www.amazon.*###nile-inline-btf_feature_div
 www.amazon.*##[data-testid="overall-summary"]
 www.amazon.*##[data-testid="ai-disclaimer"]
 www.amazon.*##[data-testid="dp-reviews-btf-ai-pills-placement"]
-! * No longer used?
-www.amazon.*##[data-csa-c-painter="review-highlights-experience"]
-www.amazon.*##.cr-reviews-ai-pills-t2
 ! - Mobile
 ! "Ask Alexa" question pills below product image carousel
 www.amazon.*###rufus-dpx-atf-mission-pills-container
@@ -517,8 +505,6 @@ www.bing.com##.b_ans.b_top:has(> .cht_container)
 www.bing.com##.b_ans:has(> #b_wpt_container_ml)
 
 ! -- https://www.bing.com/search?q=google%20gemini
-! "Meet your AI assistant" promo card at top of search results (no longer used?)
-www.bing.com###ccpg-container:has(#b_cp_upsell_box_parent)
 ! "Your Copilot is here" promo
 www.bing.com###uaanswer:has(> #b_cp_upsell_parent)
 
@@ -1013,9 +999,6 @@ www.dell.com##un-chat-va
 ||www.dell.com/csbapi/unifiedai-chat/$xhr,domain=www.dell.com
 
 ! -- https://www.dell.com/en-us/search/laptop%2015%20inch
-! Virtual assistant response to search query (No longer used?)
-||www.dell.com/csbapi/searchux/productAI/getpanelcontent/$xhr,domain=www.dell.com
-www.dell.com##.sux-virtual-assistant
 ! Stop AI chat sidebar from opening
 ||www.dell.com/cdn/assets/csb/unified-comm/bundles/*/js/dell-uai-chat.min.js$script,domain=www.dell.com
 ||www.dell.com/cdn/assets/csb/unified-comm/bundles/*/css/dell-ai-chat.min.css$stylesheet,domain=www.dell.com
@@ -1833,16 +1816,12 @@ github.com##[data-testid="nav-item-ai_resources"]
 github.com##[class^="Intro__content__"] [class^="Primer_Brand__Button-module__Button___"][href="/features/copilot"]
 
 ! -- https://github.com/home (landing page)
-! Try Copilot button (No longer used?)
-github.com##.CtaForm-secondaryAction[href="/github-copilot/pro"]
 ! Navbar - Platform - "AI Code Creation" section
 github.com##nav li:has(> div[class^="group__"]):has([href="https://github.com/features/copilot"]):has([href="https://github.com/features/ai/github-app"]):has([href="https://github.com/mcp"])
 ! Navbar - Resources - AI
 github.com##nav li:has(> [href="https://github.com/resources/articles?topic=ai"][class^="Primer_Brand__Link-module__Link___"])
 ! Navbar - Enterprise - Copilot for Business
 github.com##nav li:has(> [href="https://github.com/features/copilot/copilot-business"][class^="Primer_Brand__Link-module__Link___"])
-! "Try GitHub Copilot free" button (No longer used?)
-github.com##.Primer_Brand__Button-module__Button___lDruK[href="/github-copilot/pro"]
 ! Footer items
 github.com##[aria-labelledby="footer-title-platform"] li:has([href="/features/copilot"])
 github.com##[aria-labelledby="footer-title-platform"] li:has(> [href="/features/ai"])
@@ -1954,10 +1933,6 @@ gitlab.com##.ai-navigation-rail
 gitlab.com##[data-testid="nav-item"]:has(> [data-track-label="orbit_menu"])
 ! Profile icon > What's new for you > Duo items in sidebar
 gitlab.com#?#[data-testid="whats-new-article-toggle"]:has-text(GitLab Duo):upward(1)
-
-! -- https://gitlab.com/ (Group/Project issue pages - logged in) (no longer used?)
-! "View summarize" button
-gitlab.com##.btn:has(> svg[data-testid="tanuki-ai-icon"])
 
 ! -- https://docs.gitlab.com/topics/set_up_organization/
 ! Markdown copy button
@@ -2175,20 +2150,9 @@ developer.chrome.com,developers.google.com,docs.cloud.google.com,knowledge.works
 ! === Google Docs ===
 ! Some filters only apply to accounts with a Google Workspace or Google AI subscription
 
-! -- https://docs.google.com/document/u/0/ (Google Docs)
-! Header - Gemini button (No longer used?)
-docs.google.com###docs-sidekick-gen-ai-promo-button-container
-
 ! -- https://docs.google.com/create (Google Docs)
 ! Header - Ask Gemini sparkle icon
 docs.google.com###docs-sidekick-button-container
-! "Help me write" icon in floating menu (No longer used?)
-docs.google.com##.superfab-aitextgeneratormenu-button
-! Menubar - "Insert" > "Audio buttons" (No longer used?)
-! * Two label checks to catch placeholder during page load and finalized button
-docs.google.com##.apps-menuitem:has([aria-label="Audio buttons f5"],[aria-label="Audio buttons New f5"])
-! Menubar - "Tools" > "Audio" (No longer used?)
-docs.google.com##.apps-menuitem:has([aria-label="Audio f6"], [aria-label="Audio New f6"])
 ! Menubar - "Tools" > "Gemini"
 docs.google.com##.apps-menuitem:has(.goog-menuitem-label[aria-label="Gemini 2"])
 ! Menubar - File > Transform menu
@@ -2364,8 +2328,6 @@ drive.google.com##.De8rPe
 ! -- Viewing a PDF file
 ! Header - Gemini button
 drive.google.com##.TLiyPe
-! * (no longer used?)
-drive.google.com###viewer-sidekick-button
 ! Menubar - Tools - Suggestion controls
 ! * Only hide if summary cards are disabled
 drive.google.com##[data-list-type="MENU"] > [role="presentation"]:has(path[d^="M480-480ZM370-80L354-208q-13-5-24.5-12T307"]):has(path[d^="M280-520v-80H600v80H280Zm0,160v-80H840v80H280Zm0"])
@@ -2400,8 +2362,6 @@ www.google.com##.kfgtbc:has([class="lHmueb"])
 www.google.com##[role="dialog"][aria-label="Ask anything about anywhere"]
 ! "Ask Maps" button at top by location categories carousel
 www.google.*##.F5lvuc.QWdptd:has(.F5iire)
-! * (No longer used?)
-www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
 ! "Ask Maps" section below search autocomplete suggestions
 www.google.com##.m6QErb.iS1Ot.XiKgde.caxkfb:has([jsaction^="pane.promocard.askmapstravelcta"])
 ! "Ask Maps" button in expandable sidebar
@@ -2971,9 +2931,6 @@ ttlc.intuit.com###chip-wrapper
 ! Navbar links "Warren" and "Stocks Picked by AI"
 www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.com/warrenai"])
 www.investing.com##.quick-links_item__N8CIb:has(> [href="https://www.investing.com/pro/propicks"])
-! Promo banner for "AI-picked stocks" (No longer used?)
-www.investing.com###promo-strip:has([href^="https://www.investing.com/pro/propicks"])
-www.investing.com#$##main-header:has(promo-strip [href^="https://www.investing.com/pro/propicks"]) {margin-bottom: 66px !important}
 ! AI buttons below InvestingPro promo
 www.investing.com##a[href="/pro/propicks"]
 www.investing.com##a[href="/warrenai"]
@@ -3441,8 +3398,6 @@ blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [h
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href$="/ai?icid=DSM_Footer_AI"])
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href="https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98"])
 blogs.windows.com,developercommunity.visualstudio.com,microsoft.com##li:has(> [href$="/education/ai-in-education"])
-! * No longer used?
-microsoft.com##li:has(> [href$="/windows/ai-features?icid=DSM_Footer_WhatsNew_AIinWindows"])
 
 ! "Store Assistant" chat box pinned to bottom right
 www.microsoft.com,www.xbox.com##.copilot-container
@@ -3520,7 +3475,7 @@ learn.microsoft.com##[data-bi-name="ask-learn-assistant-entry"]
 learn.microsoft.com##[data-id="ai-summary"]
 
 ! -- https://learn.microsoft.com/en-us/search/?terms=test (Search results)
-! AI search summary (no longer used?)
+! AI search summary
 learn.microsoft.com###search-answer
 
 ! -- https://learn.microsoft.com/en-us/answers/questions/5825218/any-impact-if-secure-boot-is-on-but-secure-boot-ce
@@ -3544,15 +3499,10 @@ word.cloud.microsoft##.f187e7yg:has(.___142hl50 [alt="Write faster with Copilot"
 ! Explore Copilot section
 word.cloud.microsoft##[aria-label="Explore Copilot section."]
 word.cloud.microsoft##.___qeeaaj0:has(> [aria-label="Explore Copilot section."]:only-child)
-! "Try Copilot" suggestions (logged out) (No longer used?)
+! "Try Copilot" suggestions (logged out)
 word.cloud.microsoft##[role="region"][aria-label="Try Copilot"]
 ! "What would you like to create today" prompt box (logged in)
 word.cloud.microsoft##.___h6kil70[aria-label="copilot"]
-! Recommended template for "Copilot prompts for Word"
-! * English (No longer used?)
-word.cloud.microsoft##[role="tabpanel"]:has(img[alt="Quickstart guide to Copilot in Word null modern simple"])
-! * Other languages (https://word.cloud.microsoft/es-ES/)
-word.cloud.microsoft##.f10pi13n.fly5x3f.f1gl81tg.f22iagw.f1vx9l62.fnkimw8.f70vs8p.f1jh79k8.tile:has(> [aria-label~="Copilot"])
 
 ! -- With document open
 ! Navbar buttons (Home tab) for Copilot
@@ -3567,8 +3517,6 @@ excel.cloud.microsoft##.f187e7yg:has(.___142hl50 [alt="Work smarter with Copilot
 ! Copilot section
 excel.cloud.microsoft##[role="region"][aria-label="Explore Copilot section."]
 excel.cloud.microsoft##.___qeeaaj0:has([role="region"][aria-label="Explore Copilot section."]:only-child)
-! "Copilot in Excel" recomended template (No longer used?)
-excel.cloud.microsoft##[role="tabpanel"]:has(img[alt="Quickstart guide to Copilot in Excel null modern"])
 
 ! -- https://excel.cloud.microsoft/ (With document open)
 ! Floating copilot button + network requests
@@ -3649,8 +3597,6 @@ support.microsoft.com###start-your-copilot-journey-here + .homePage-featureGrid
 ! -- https://support.microsoft.com/en-us/office/create-professional-slide-layouts-with-designer-53c77d7b-dc40-45c2-b684-81415eac0617
 ! "Get help with Copilot" banner at top of article
 support.microsoft.com###copilotBanner
-! "Need more help? Try Copilot" in sidebar (no longer used?)
-support.microsoft.com###copilotRailBanner
 
 ! === Microsoft Teams ===
 ! -- https://teams.microsoft.com/v2/ (logged in)
@@ -5688,11 +5634,6 @@ finance.yahoo.com##.scout-fab-split-half--scout
 ! "What's happening with [stock]" summary
 finance.yahoo.com##.ai-analyst-hybrid-banner
 
-! -- https://finance.yahoo.com/technology/ai/articles/us-threatens-sanctions-against-chinese-153705506.html
-! Mid-article "Ask Yahoo Scout" (No longer used?)
-finance.yahoo.com##.dig-deeper-wrapper
-finance.yahoo.com##[data-testid="lazym-digDeeper"] + .skeleton-container
-
 ! === Yahoo Japan ===
 ! -- https://www.yahoo.co.jp/ (Homepage)
 ! Header - AI suggested topic
@@ -5944,10 +5885,6 @@ studio.youtube.com##[test-id="VIDEO_BRAINSTORM_IDEA"]
 ! "Get Suggestions" button for thumbnail
 ! * `:has()` filter used to remove empty space
 studio.youtube.com##.ytcpVideoThumbnailEditorActionButtons:has(> #ask-studio-button:only-child)
-studio.youtube.com###ask-studio-button
-! * Possibly no longer used
-studio.youtube.com##.ytcpVideoThumbnailEditorAskStudioContainer
-studio.youtube.com##.ask-studio-container
 ! Editor - Create - Turn audio into Short
 studio.youtube.com###entrypoint-audiovision-shorts-row
 
