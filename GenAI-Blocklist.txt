@@ -3581,12 +3581,7 @@ sharepoint.com#?#[data-automation-id="designIdeas"]:upward(1)
 ! -- https://support.microsoft.com/en-us
 ! "Try Copilot Chat" button in header
 ! * Button starts as "Buy Microsoft 365", but may change into Copilot button during page load.
-!#if ext_ublock
 support.microsoft.com##+js(json-edit, $.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"])
-!#else
-! * Adguard compatible. See https://github.com/AdguardTeam/AdguardForiOS/issues/2583
-support.microsoft.com##+js(json-prune, $.ad[?@.overrideContentSelector=="#c-uhf-nav-cta"][?@.campaignId=="cmmd71pygu7"])
-!#endif
 ! * Backup cosmetic filter
 support.microsoft.com###buyInstallButton[href^="https://m365.cloud.microsoft/chat"]
 ! "Start your Copilot journey" section
@@ -5557,12 +5552,7 @@ www.yahoo.com##[data-uh-scout-ga4-opener]
 ! * Smaller window size
 www.yahoo.com##div.shrink-0:has(> div > div > [data-uh-scout-ga4-opener])
 ! Search bar - AI search suggestion
-!#if ext_ublock
-www.yahoo.com##+js(json-edit-fetch-response, v2:$.r[?@.m==89], propsToMatch, /sugg/gossip/gossip-us-fastbreak)
-!#else
-! * Needed for iOS Adguard, see https://github.com/AdguardTeam/AdguardForiOS/issues/2583
-www.yahoo.com##+js(json-prune-fetch-response, $.r[?@.m==89])
-!#endif
+www.yahoo.com##+js(json-edit-fetch-response, $.r[?@.m==89], propsToMatch, /sugg/gossip/gossip-us-fastbreak)
 ! Floating chatbot in bottom-left corner
 www.yahoo.com##.ymp-uh-scout-widget-root
 ! Featured item from from Yahoo Scout below search bar 
