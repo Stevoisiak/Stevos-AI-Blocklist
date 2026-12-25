@@ -5715,10 +5715,6 @@ search.yahoo.co.jp##.AnswerAiNavigation__content
 ! "Search with Yandex AI" placeholder text 
 yandex.com##.search3__placeholder-label
 
-! -- https://ya.ru/
-! (no longer used?)
-ya.ru##.alice-ai-button__wrapper
-
 ! -- https://yandex.com/search/?text=test&lr=202
 ! Navbar - yandex ai
 ya.ru,yandex.com,yandex.ru##.HeaderNav-Tab[href$="&promo=force_neuro"]
