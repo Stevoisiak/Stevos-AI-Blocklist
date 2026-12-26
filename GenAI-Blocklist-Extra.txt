@@ -534,10 +534,15 @@ www.google.*###gb > div:has([href^="https://labs.google.com/search?"])
 www.google.*##.gTxCBd:has(> [href^="https://labs.google.com/search?"])
 ! Restore non-AI overview boxes on searches with invalid time-based filter
 ! Experimental filter
-! Source: https://www.reddit.com/r/uBlockOrigin/comments/1veglr3/filter_to_block_google_ai_overview_from_even/
 !#if ext_ublock
+! Source: https://www.reddit.com/r/uBlockOrigin/comments/1veglr3/filter_to_block_google_ai_overview_from_even/
 ||www.google.com/search?$uritransform=/(^(?!.*&tbs=).*$)/$1&tbs=1/
+!#else
+! Source: https://github.com/AdguardTeam/AdguardBrowserExtension/issues/3695#issuecomment-7986586256
+||www.google.com/search?$urltransform=/^\/search\?([^#]*)/\/search?\$1&tbs=1/
+@@||www.google.com/search?*&tbs=$urltransform
 !#endif
+
 ! Change AI mode searches into normal searches
 !#if ext_ublock
 ! * Doesn't work in AdGuard, see https://github.com/AdguardTeam/AdguardBrowserExtension/issues/3700
