@@ -5748,17 +5748,12 @@ m.youtube.com##.engagement-panel-section-list-footer-wrapper
 !   only one non-AI audio option exists. Does not work when loading videos directly from a URL.
 ! * Targets response from 'https://www.youtube.com/youtubei/v1/get_watch'
 ! * Filter by paintboth1234 (https://www.reddit.com/r/uBlockOrigin/comments/1npyxsc/comment/ng4kmje/)
-!#if ext_ublock
-www.youtube.com##+js(json-edit, v2:$..adaptiveFormats[?@.audioTrack.isAutoDubbed])
-www.youtube.com##+js(json-edit-xhr-response, v2:$..adaptiveFormats[?@.audioTrack.isAutoDubbed], propsToMatch, /youtubei)
-www.youtube.com##+js(json-edit-fetch-response, v2:$..adaptiveFormats[?@.audioTrack.isAutoDubbed], propsToMatch, /youtubei)
-! Would fix filtering on initial URL load, but causes conflicts
-! (See https://github.com/uBlockOrigin/uBlock-issues/issues/4187)
+www.youtube.com##+js(json-edit, $..adaptiveFormats[?@.audioTrack.isAutoDubbed])
+www.youtube.com##+js(json-edit-xhr-response, $..adaptiveFormats[?@.audioTrack.isAutoDubbed], propsToMatch, /youtubei)
+www.youtube.com##+js(json-edit-fetch-response, $..adaptiveFormats[?@.audioTrack.isAutoDubbed], propsToMatch, /youtubei)
+! * Would fix auto-dub filtering on initial URL load, but conflicts with json-edit
+!   (See https://github.com/uBlockOrigin/uBlock-issues/issues/4187)
 ! www.youtube.com##+js(edit-object-on-setter, ytInitialPlayerResponse, $..adaptiveFormats[?@.audioTrack.isAutoDubbed])
-!#else
-! * Alternate filter for AdGuard support
-www.youtube.com#%#//scriptlet('json-prune', '$..adaptiveFormats[?@.audioTrack.isAutoDubbed]')
-!#endif
 ! * Backup to remove auto-dub menu options when video loaded directly via URL or trusted filters are disabled in AdGuard.
 !   This will not prevent the auto-dubbed audio from playing as the default selection.
 www.youtube.com##.ytp-menuitem-section-header
