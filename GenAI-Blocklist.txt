@@ -197,8 +197,6 @@ www.amazon.*###bap-rufus-pills
 ! -- https://health.amazon.com/
 ! "Health AI" button in navbar
 health.amazon.com###nav-health-ai
-! "Health AI" promo section
-health.amazon.com##.bg-no-repeat[style*="background-image:url('https://m.media-amazon.com/images/G/01/ahs/health_ai/opt-in/HealthAI_Background_CDF0E9.jpg');"]
 
 ! -- https://health.amazon.com/onemedical
 ! "Health AI" in navbar
