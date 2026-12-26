@@ -190,6 +190,10 @@ www.amazon.*##.signpostWidget:has(> [data-csa-c-painter="agentsTextSignpost.invi
 ! "Ask Alexa about this order" button on order history page
 www.amazon.*##.yo-ask-order-pill
 
+! -- https://www.amazon.com/gp/buyagain
+! Alexa pill suggestions when product is selected
+www.amazon.*###bap-rufus-pills
+
 ! -- https://health.amazon.com/
 ! "Health AI" button in navbar
 health.amazon.com###nav-health-ai
