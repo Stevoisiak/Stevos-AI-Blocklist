@@ -637,6 +637,10 @@ search.brave.com###llm-snippet
 search.brave.com##.footer-button:has(> svg > [d^="M11.352 2.005a2.234 2.234 0 0 0-2.168"])
 search.brave.com##.footer-button:has(> svg > [d^="M11.352 2.005a2.234 2.234 0 0 0-2.168"]) + .spacing
 
+! === Brick Fanatics ===
+! Floating icon for Studzo AI price tracker + chat assistant [chatbot]
+||www.brickfanatics.com/studzo/widget.js$script,domain=www.brickfanatics.com
+
 ! === Bricks ===
 ! -- https://www.thebricks.com/resources/how-to-untable-in-excel
 ! Header
