@@ -5783,6 +5783,8 @@ www.youtube.com##+js(json-prune, $[?..paygatedQualitiesMetadata.qualityDetails[?
 
 ! - Automatic video chapters
 ! Method 1: JSON
+! ** Works when clicking video links from YouTube, but not when loading URL directly
+!    See https://github.com/Stevoisiak/Stevos-AI-Blocklist/issues/270
 ! * Playback bar chapter segments
 m.youtube.com,www.youtube.com##+js(json-edit, $..[?@.playerBar.multiMarkersPlayerBarRenderer.visibleOnLoad.key=="AUTO_CHAPTERS"])
 ! * "In this video" sidebar chapters + backup for playback bar
