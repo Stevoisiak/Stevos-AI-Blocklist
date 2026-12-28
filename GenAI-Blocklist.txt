@@ -2388,6 +2388,12 @@ meet.google.com#?#div[jsshadow][jscontroller="dGzwdb"]:has-text(Express yourself
 ! "Google AI" in left sidebar
 one.google.com##.aTVMOe.RLyrIe.KGSMie
 
+! === Google Scripts ===
+! -- https://script.google.com/
+! Top bar Gemini icon
+! * Only appears on accounts with Google One/AI subscription
+script.google.com##.Plmfoe
+
 ! === Google Search ===
 ! * The format of AI elements in searches often vary. Can be influenced by changing search terms, switching between desktop and mobile, toggling features in Google Labs, etc.
 ! * Use wildcards for region-specific sites
