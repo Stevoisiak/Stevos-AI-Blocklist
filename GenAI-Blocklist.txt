@@ -4851,6 +4851,11 @@ www.target.com#?#[data-test="questionUserNickname"]:has-text(AI Shopping Assista
 ! Review summary
 www.target.com##div:has(> [data-test="review-summary-title"])
 
+! === Taste of Home ===
+! -- https://www.tasteofhome.com/
+! Header - AI "Recipe Search" Button
+www.tasteofhome.com##.tmbi-ai-search
+
 ! === TechBloat ===
 ! -- https://www.techbloat.com/youtube-adds-ai-upscaled-super-resolution-for-low-quality-videos.html
 ! Modal popup button
