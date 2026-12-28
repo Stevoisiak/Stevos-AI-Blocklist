@@ -4846,8 +4846,8 @@ www.target.com#?#[data-test="questionUserNickname"]:has-text(AI Shopping Assista
 www.target.com##div:has(> [data-test="review-summary-title"])
 
 ! === Taste of Home ===
-! -- https://www.tasteofhome.com/recipes/creamy-make-ahead-mashed-potatoes/
-! AI-Powered Search Button
+! -- https://www.tasteofhome.com/
+! Header - AI "Recipe Search" Button
 www.tasteofhome.com##.tmbi-ai-search
 
 ! === TechBloat ===
