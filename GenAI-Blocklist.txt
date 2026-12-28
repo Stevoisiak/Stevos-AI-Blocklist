@@ -5800,6 +5800,8 @@ m.youtube.com##+js(json-edit, $..[?@.horizontalCardListRenderer.header.richListH
 ! TODO: Remove segments on playback bar
 ! * Player - Chapter tooltips when hovering progress bar
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-progress-bar-pill-title
+! * Player - Fix SponsorBlock re-adding the chapter tooltips
+www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-tooltip-title.sponsorCategoryTooltip
 ! * Player - Chapter near video time 
 www.youtube.com##.watch-root-element:has([target-id="engagement-panel-macro-markers-auto-chapters"]) .ytp-chapter-container
 ! * Description - Chapter cards
