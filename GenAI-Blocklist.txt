@@ -5865,6 +5865,8 @@ studio.youtube.com###main-menu > .ytcp-navigation-drawer:has([href$="/ask_studio
 ! -- https://studio.youtube.com/channel/[channel_id]/ (Dashboard tab)
 ! "Catch me up on this video"
 studio.youtube.com##ytcp-creator-chat-entrypoint-button
+! News carousel - Ask YouTube promo
+studio.youtube.com##+js(json-edit-xhr-response, $..carouselCard.items[?@.basicItemLargeImage.imageAction.url=="https://support.google.com/youtube/answer/16291691"], propsToMatch, /youtubei/v1/creator/get_channel_dashboard)
 
 ! -- https://studio.youtube.com/channel/[channel_id]/videos/ (Content tab)
 ! Inspiration tab
