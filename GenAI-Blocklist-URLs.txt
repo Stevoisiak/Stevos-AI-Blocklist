@@ -70,6 +70,7 @@
 ||policychat.thehub.ca^$document
 ||pollo.ai^$document
 ||qwen.ai^$document
+||qwen.com^$document
 ||raphael.app^$document
 ||recraft.ai^$document
 ||simplified.com^$document
