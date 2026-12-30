@@ -935,6 +935,13 @@ coolors.co###footer_menu [href="/color-bot"]
 coolors.co###generator_ai-btn
 coolors.co###popover-hint:has(.icon-ai-sparkles-18px)
 
+! === Costco ===
+! -- https://www.costco.com/p/-/100471425
+! Member review summary
+||apps.bazaarvoice.com/apps/review_summaries/$script,domain=www.costco.com
+! * Loading placeholder
+www.costco.com###bv_review_maincontainer .goTcGM > div:has(> .eYyiQm)
+
 ! === Crate & Barrel ===
 ! -- https://www.crateandbarrel.com/facette-white-vase-8.5-by-athena-calderone/s677502
 ! Review summary
