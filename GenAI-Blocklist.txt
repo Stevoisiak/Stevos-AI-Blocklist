@@ -2840,6 +2840,11 @@ www.ibm.com##.chat-launcher-container
 www.ibm.com###IBV-Insights-AI-Launch-Button
 www.ibm.com##[class^="WatsonChatBotLauncher-styled__BetaLauncherContainer-sc-"]
 
+! === Ikea ===
+! -- https://www.ikea.com/us/en/p/kallax-shelf-unit-black-brown-40415601/
+! Customer review summary [review-summary]
+www.ikea.com##.pipf-highlight-reviews__summary-card
+
 ! === Il Sole 24 Ore ===
 ! -- https://www.ilsole24ore.com/
 ! Header button
