@@ -4035,6 +4035,10 @@ pictory.ai###livex-chatbot-app
 !   the image pages, but only the former has the `gen_ai_topics` property in search results.
 www.pinterest.com##+js(json-prune, resource_response.data.results.[-].gen_ai_topics)
 
+! -- https://www.pinterest.com/pin/469359592423411424/
+! Compare button (requires login)
+www.pinterest.com##.FlexItem_w:has(> .ai-comparison-entrypoint)
+
 ! === Pixiv ===
 ! Hide images with "AI-generated" label
 ! * Filtered images should match Pixiv's own AI filter (https://www.pixiv.help/hc/en-us/articles/11866167926809-What-are-display-settings-for-AI-generated-work)
