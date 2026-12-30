@@ -150,6 +150,9 @@ www.amazon.*##.nav-search-rufus-container > #nav-flyout-rufus
 ! Rufus button that appears when highlighting text
 ! * Also blocked by rufus network filter
 www.amazon.*###rufus-ask-rufus-tooltip
+! Price history button
+! * Annoyingly, price history seems to be an AI-only feature. Try https://camelcamelcamel.com/ instead.
+www.amazon.*##[id^="rufus-price-ingress-"]
 ! "Ask Alexa" question suggestions below product image carousel
 www.amazon.*###nile-inline_feature_div
 ! "Hear the highlights" AI summary
