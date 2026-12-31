@@ -626,8 +626,12 @@ search.brave.com##+js(set-cookie, summarizer, 0)
 search.brave.com##.settings-content > .card > section:has([href="/help/ai"]):has(input[type="checkbox"]:not(:checked))
 
 ! -- https://search.brave.com/ (Homepage)
-! Purple "Ask" button in search bar
+! Search bar - Plus button (+)
+search.brave.com##.ai-features-button-icon
+! Search bar - Ask button
 search.brave.com###submit-llm-button
+! Boards/Chats buttons below search bar
+search.brave.com##.home-quick-nav
 
 ! -- https://search.brave.com/search?q=Why+are+we+here (Search results)
 ! "Ask" tab in navbar
